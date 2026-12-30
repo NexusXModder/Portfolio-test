@@ -1,0 +1,1773 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta name="google-site-verification" content="MfomEd663KKoEX0m4LBAbf8NuATE89K2LmkgldsoTm0" />
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>NexusXModder | Web App &amp; API Developer Portfolio</title>
+  <meta name="description" content="NexusXModder is a web app and API developer building browser experiences, backend systems, developer tools and interactive projects.">
+  <link rel="canonical" href="https://nexusxmodder.is-a.dev/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#FAFAFA">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="NexusXModder">
+  <meta property="og:title" content="NexusXModder | Web App &amp; API Developer">
+  <meta property="og:description" content="A collection of web applications, APIs, developer tools and interactive projects built by NexusXModder.">
+  <meta property="og:url" content="https://nexusxmodder.is-a.dev/">
+  <meta property="og:image" content="https://nexusxmodder.is-a.dev/assets/og-nexusxmodder.jpg">
+  <meta property="og:image:alt" content="NexusXModder — Web App & API Developer portfolio preview">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="NexusXModder | Web App &amp; API Developer">
+  <meta name="twitter:description" content="Web applications, APIs, developer tools and interactive projects by NexusXModder.">
+  <meta name="twitter:image" content="https://nexusxmodder.is-a.dev/assets/hero_portrait.png">
+  <meta name="twitter:image:alt" content="NexusXModder developer portfolio portrait">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://nexusxmodder.is-a.dev/#website",
+        "url": "https://nexusxmodder.is-a.dev/",
+        "name": "NexusXModder",
+        "description": "Developer portfolio featuring web applications, APIs, developer tools and interactive projects.",
+        "publisher": { "@id": "https://nexusxmodder.is-a.dev/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://nexusxmodder.is-a.dev/#person",
+        "name": "NexusXModder",
+        "url": "https://nexusxmodder.is-a.dev/",
+        "image": "https://nexusxmodder.is-a.dev/assets/hero_portrait.png",
+        "jobTitle": "Web App & API Developer",
+        "sameAs": [
+          "https://github.com/NexusXModder",
+          "https://t.me/NexusXModder",
+          "https://www.instagram.com/ariyan.inf3cted/"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://nexusxmodder.is-a.dev/#webpage",
+        "url": "https://nexusxmodder.is-a.dev/",
+        "name": "NexusXModder | Web App & API Developer",
+        "isPartOf": { "@id": "https://nexusxmodder.is-a.dev/#website" },
+        "about": { "@id": "https://nexusxmodder.is-a.dev/#person" }
+      }
+    ]
+  }
+  </script>
+  
+  <!-- Tailwind CSS v3 with Plugins -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              black: '#0D0D0D',
+              dark: '#141414',
+              gray: '#7A7A7A',
+              light: '#F8F9FA',
+              border: '#E5E5E5'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Typography & Gradients Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="FlexCarousel.css">
+  <link rel="stylesheet" href="project-showcase.css">
+  <link rel="stylesheet" href="swarm/type-hero.css">
+  <style>
+    @view-transition { navigation: auto; }
+    html { scroll-behavior: smooth; }
+    ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 220ms; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } ::view-transition-old(root), ::view-transition-new(root) { animation: none; } }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FAFAFA;
+      color: #121212;
+      overflow-x: clip;
+      selection-background-color: #000;
+      selection-color: #fff;
+    }
+
+    /* Keep the horizontal "Shipped & Live" track and its 95-105vw panels inside the page.
+       Without this, the document can become wider than the phone's desktop-site viewport,
+       and the area past the body edge shows as a blank white strip. */
+    html { background-color: #FAFAFA; overflow-x: clip; max-width: 100%; }
+    main#home, section#about { overflow-x: clip; max-width: 100%; }
+    #exp-sticky-viewport { overflow: hidden; max-width: 100%; }
+    div:has(> #exp-horizontal-stage) { overflow: hidden; max-width: 100%; }
+    #exp-horizontal-stage { max-width: none; }
+
+    ::selection {
+      background: #000;
+      color: #fff;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* ============================================================
+       EXPERIENCE HORIZONTAL SPATIAL CANVAS
+       ============================================================ */
+    #exp-horizontal-stage {
+      will-change: transform;
+      transform: translate3d(0, 0, 0);
+    }
+    .exp-panel {
+      will-change: transform, opacity;
+    }
+    .exp-date-bg {
+      will-change: transform;
+    }
+    @keyframes expLivingFlow {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+    .exp-living-flow {
+      animation: expLivingFlow 4.5s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #experience {
+        height: auto !important;
+      }
+      #exp-sticky-viewport {
+        position: relative !important;
+        height: auto !important;
+        overflow: visible !important;
+      }
+      #exp-horizontal-stage {
+        flex-direction: column !important;
+        width: 100% !important;
+        transform: none !important;
+      }
+      .exp-panel {
+        width: 100% !important;
+        padding-top: 5rem !important;
+        padding-bottom: 5rem !important;
+      }
+      .exp-living-flow {
+        animation: none !important;
+      }
+    }
+
+    #project-modal {
+      transition: opacity 380ms cubic-bezier(0.16, 1, 0.3, 1), backdrop-filter 380ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #project-modal-card {
+      transition: transform 440ms cubic-bezier(0.16, 1, 0.3, 1), opacity 360ms cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform, opacity;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* ============================================================
+       EDITORIAL HERO TITLE
+       ============================================================ */
+    /* Metallic gradient for lower text ("PORTFOLIO") only */
+    .metallic-title {
+      display: inline-block;
+      background: linear-gradient(180deg, #1A1A1A 0%, #4A4A4A 35%, #8E8E8E 60%, #BDBDBD 85%, #E5E5E5 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Portrait gradient mask so bottom of person fades cleanly into background */
+    .hero-portrait-mask {
+      mask-image: linear-gradient(black 65%, transparent 100%);
+      -webkit-mask-image: linear-gradient(black 65%, transparent 100%);
+    }
+
+    .footer-metallic-title {
+      background: linear-gradient(180deg, #FFFFFF 0%, #a8a8a8 50%, #444444 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      transition: filter 0.3s ease;
+    }
+    .footer-metallic-title:hover {
+      filter: brightness(1.2);
+    }
+
+    .letter-spacing-widest {
+      letter-spacing: 0.18em;
+    }
+
+    .pill-btn {
+      border: 1px solid #D6D6D6;
+      border-radius: 9999px;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .pill-btn:hover {
+      border-color: #000000;
+      transform: translateY(-1px);
+    }
+
+    .circle-btn {
+      border: 1px solid #D1D1D1;
+      border-radius: 9999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, background-color 0.25s ease;
+    }
+    .circle-btn:hover {
+      border-color: #000;
+      transform: scale(1.08);
+      background-color: #f0f0f0;
+    }
+
+    /* Hero portrait mask */
+    .hero-portrait-mask {
+      mask-image: linear-gradient(to bottom, black 65%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to bottom, black 65%, transparent 100%);
+    }
+
+    /* Header signature marker: centered in the mobile header's available space. */
+    .brand-wordmark { min-height: 44px; position: relative; }
+    .brand-wordmark::after {
+      content: "";
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      margin-left: 8px;
+      flex: 0 0 7px;
+      border-radius: 50%;
+      background: #111;
+      animation: brand-dot-breathe 3.6s ease-in-out infinite;
+    }
+    .header-center-dot {
+      display: none;
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 7px;
+      height: 7px;
+      margin: 0;
+      border-radius: 50%;
+      background: #111;
+      transform: translate(-50%, -50%);
+      animation: brand-mark-morph 5.4s cubic-bezier(.65,0,.35,1) infinite;
+      pointer-events: none;
+      will-change: clip-path, border-radius, transform;
+    }
+    @keyframes brand-dot-breathe {
+      0%, 100% { opacity: .92; transform: scale(1); }
+      50% { opacity: .68; transform: scale(.94); }
+    }
+    @keyframes brand-mark-morph {
+      0%, 18% {
+        clip-path: polygon(50% 0%, 75% 7%, 93% 25%, 100% 50%, 93% 75%, 75% 93%, 50% 100%, 25% 93%, 7% 75%, 0% 50%, 7% 25%, 25% 7%);
+        border-radius: 50%;
+        transform: translate(-50%, -50%) rotate(0deg) scale(1);
+        opacity: .94;
+      }
+      34%, 50% {
+        clip-path: polygon(50% 0%, 62.5% 25%, 75% 50%, 87.5% 75%, 100% 100%, 75% 100%, 50% 100%, 25% 100%, 0% 100%, 12.5% 75%, 25% 50%, 37.5% 25%);
+        border-radius: 0;
+        transform: translate(-50%, -50%) rotate(120deg) scale(.96);
+        opacity: .88;
+      }
+      68%, 84% {
+        clip-path: polygon(0% 0%, 50% 0%, 100% 0%, 100% 50%, 100% 100%, 50% 100%, 0% 100%, 0% 50%, 0% 0%, 0% 0%, 0% 0%, 0% 0%);
+        border-radius: 2px;
+        transform: translate(-50%, -50%) rotate(180deg) scale(.94);
+        opacity: .92;
+      }
+      100% {
+        clip-path: polygon(50% 0%, 75% 7%, 93% 25%, 100% 50%, 93% 75%, 75% 93%, 50% 100%, 25% 93%, 7% 75%, 0% 50%, 7% 25%, 25% 7%);
+        border-radius: 50%;
+        transform: translate(-50%, -50%) rotate(360deg) scale(1);
+        opacity: .94;
+      }
+    }
+    @media (max-width: 1199px) {
+      .brand-wordmark::after { display: none; }
+      .header-center-dot { display: block; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .brand-wordmark::after, .header-center-dot { animation: none; }
+    }
+    @media (max-width: 1199px) {
+      header[data-purpose="site-navigation"] { padding-right: 12px; }
+      .header-social-controls {
+        gap: 3px;
+        padding: 4px;
+      }
+      .header-social-controls .social-icon,
+      .header-social-controls .menu-trigger {
+        width: 28px;
+        height: 28px;
+      }
+      .header-social-controls .social-icon svg,
+      .header-social-controls .menu-trigger svg {
+        width: 14px;
+        height: 14px;
+      }
+      .header-social-controls .menu-trigger { margin-left: 1px; }
+    }
+
+    /* Gliding navigation indicator */
+    .desktop-navigation { position: relative; isolation: isolate; }
+    .desktop-navigation .nav-glider {
+      position: absolute;
+      z-index: 0;
+      top: 4px;
+      left: 4px;
+      height: calc(100% - 8px);
+      width: 0;
+      border-radius: 9999px;
+      background: #f0f0f0;
+      box-shadow: inset 0 0 0 1px rgba(0,0,0,.045);
+      transform: translate3d(0,0,0);
+      transition: transform 560ms cubic-bezier(.22,1,.36,1), width 560ms cubic-bezier(.22,1,.36,1);
+      pointer-events: none;
+    }
+    .desktop-navigation .nav-link {
+      position: relative;
+      z-index: 1;
+      transition: color 240ms ease;
+    }
+    .desktop-navigation .nav-link:hover,
+    .desktop-navigation .nav-link.is-active { color: #111; }
+    .desktop-navigation .nav-link:focus-visible { outline: 2px solid #111; outline-offset: 3px; }
+
+    /* Social controls: quiet hover lift with immediate tactile press feedback. */
+    .social-icon {
+      -webkit-tap-highlight-color: transparent;
+      transition: color 220ms ease, background-color 220ms ease, transform 320ms cubic-bezier(.2,.8,.2,1);
+    }
+    .social-icon svg { transition: transform 320ms cubic-bezier(.2,.8,.2,1); }
+    .social-icon:hover { transform: translateY(-2px); }
+    .social-icon:hover svg { transform: scale(1.09); }
+    .social-icon:active { transform: scale(.88); transition-duration: 90ms; }
+    .social-icon:active svg { transform: scale(.92); transition-duration: 90ms; }
+    .menu-trigger { transition: background-color 220ms ease, transform 300ms cubic-bezier(.2,.8,.2,1); }
+    .menu-trigger:active { transform: scale(.88); transition-duration: 90ms; }
+
+    /* Drawer motion is anchored to the actual menu button, not an arbitrary corner. */
+    .mobile-drawer {
+      transition: opacity 300ms ease, backdrop-filter 300ms ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .mobile-drawer-content {
+      transform: translate3d(12px,-8px,0) scale(.91);
+      transform-origin: var(--menu-origin-x, 100%) var(--menu-origin-y, 0px);
+      opacity: 0;
+      transition: transform 430ms cubic-bezier(.2,.82,.2,1), opacity 250ms ease;
+      will-change: transform, opacity;
+    }
+    .mobile-drawer.is-open .mobile-drawer-content {
+      transform: translate3d(0,0,0) scale(1);
+      opacity: 1;
+    }
+    .mobile-drawer nav a {
+      opacity: 0;
+      transform: translate3d(12px,5px,0);
+      transition: opacity 230ms ease, transform 360ms cubic-bezier(.2,.8,.2,1), color 180ms ease;
+    }
+    .mobile-drawer.is-open nav a { opacity: 1; transform: translate3d(0,0,0); }
+    .mobile-drawer.is-open nav a:nth-child(1) { transition-delay: 55ms; }
+    .mobile-drawer.is-open nav a:nth-child(2) { transition-delay: 85ms; }
+    .mobile-drawer.is-open nav a:nth-child(3) { transition-delay: 115ms; }
+    .mobile-drawer.is-open nav a:nth-child(4) { transition-delay: 145ms; }
+    .mobile-drawer.is-open nav a:nth-child(5) { transition-delay: 175ms; }
+    .mobile-drawer.is-open nav a:nth-child(6) { transition-delay: 205ms; }
+    .mobile-drawer.is-open nav a:nth-child(7) { transition-delay: 235ms; }
+    .mobile-drawer.is-open nav a:nth-child(8) { transition-delay: 265ms; }
+    #mobile-menu-btn svg { overflow: visible; }
+    #mobile-menu-btn svg line { transform-box: fill-box; transform-origin: center; transition: transform 260ms cubic-bezier(.2,.8,.2,1), opacity 160ms ease; }
+    #mobile-menu-btn[aria-expanded="true"] svg line:first-child { transform: translateY(5px) rotate(45deg); }
+    #mobile-menu-btn[aria-expanded="true"] svg line:nth-child(2) { opacity: 0; }
+    #mobile-menu-btn[aria-expanded="true"] svg line:last-child { transform: translateY(-5px) rotate(-45deg); }
+    @media (prefers-reduced-motion: reduce) {
+      .desktop-navigation .nav-glider, .mobile-drawer, .mobile-drawer-content,
+      .mobile-drawer nav a, #mobile-menu-btn svg line, .social-icon, .social-icon svg, .menu-trigger { transition: none !important; }
+      .mobile-drawer nav a { opacity: 1; transform: none; }
+    }
+
+    /* Accordion transition styles */
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease, margin 0.3s ease;
+      opacity: 0;
+    }
+    .accordion-item.active .accordion-content {
+      max-height: 250px;
+      opacity: 1;
+      margin-top: 1rem;
+    }
+
+    /* Toast animation */
+    .toast-enter {
+      transform: translateY(100%);
+      opacity: 0;
+    }
+    .toast-active {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Dark, restrained iOS-inspired contact alert */
+    #contact-success-modal {
+      background: rgba(4, 7, 6, .18);
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+      transition: opacity 240ms ease;
+    }
+    #contact-success-card {
+      font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+      background: rgba(24, 26, 25, .97);
+      color: #f5f5f4;
+      border: 1px solid rgba(255,255,255,.11);
+      box-shadow: 0 24px 72px rgba(0,0,0,.30), 0 2px 10px rgba(0,0,0,.16);
+      transform: perspective(1000px) translateY(22px) scale(.86) rotateX(12deg);
+      transform-origin: 50% 65%;
+      opacity: 0;
+      transition:
+        transform 520ms cubic-bezier(.16, 1.35, .3, 1),
+        opacity 220ms ease;
+      will-change: transform, opacity;
+    }
+    #contact-success-card.is-open {
+      transform: perspective(1000px) translateY(0) scale(1) rotateX(0);
+      opacity: 1;
+    }
+    #contact-success-title {
+      font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+      font-weight: 600;
+      letter-spacing: -.035em;
+      color: #fafaf9;
+    }
+    #contact-success-description {
+      color: rgba(245,245,244,.72);
+      font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+      letter-spacing: -.018em;
+    }
+    #contact-success-dismiss {
+      color: #d6e5dc;
+      border-top: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.025);
+      font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -.015em;
+      border-radius: 0 0 20px 20px;
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+    #contact-success-dismiss:hover,
+    #contact-success-dismiss:focus-visible {
+      color: #fff;
+      background: rgba(255,255,255,.075);
+    }
+    #contact-success-modal[hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      #contact-success-modal, #contact-success-card { transition: none !important; }
+    }
+  </style>
+</head>
+<body class="antialiased text-[#111] bg-[#FAFAFA]">
+
+  <!-- Notification Toast Container -->
+  <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- BEGIN: Navigation Header -->
+  <header class="relative z-40 bg-[#FAFAFA] transition-all duration-300 w-full pt-6 pb-4 px-6 md:px-14 max-w-[1400px] mx-auto flex items-center justify-between" data-purpose="site-navigation">
+    <!-- Brand Wordmark -->
+    <a class="brand-wordmark group font-extrabold text-xl tracking-tight text-black flex items-center" href="#home">
+      <span id="swarm-hero" class="type-slot" data-type="loading" role="img" aria-label="NexusXModder">
+        <span class="type-host" data-type-host><span class="type-line type-line-big">NexusXModder</span></span>
+      </span>
+    </a>
+    <span class="header-center-dot" aria-hidden="true"></span>
+
+    <!-- Center Navigation Links (Pill with no unwanted wrapping) -->
+    <nav id="desktop-navigation" class="desktop-navigation hidden min-[1200px]:flex items-center gap-1 p-1 bg-white/95 border border-[#E2E2E2] rounded-full shadow-sm text-xs font-semibold tracking-wider text-neutral-600" aria-label="Primary navigation">
+      <span class="nav-glider" aria-hidden="true"></span>
+      <a id="nav-home" class="nav-link is-active px-4 py-2 rounded-full border border-transparent text-black whitespace-nowrap" aria-current="page" href="#home">HOME</a>
+      <a id="nav-about" class="nav-link px-4 py-2 rounded-full border border-transparent text-neutral-600 whitespace-nowrap" href="#about">ABOUT ME</a>
+      <a id="nav-experience" class="nav-link px-4 py-2 rounded-full border border-transparent hover:border-neutral-200 hover:text-black transition whitespace-nowrap" href="#experience">EXPERIENCE</a>
+      <a id="nav-projects" class="nav-link px-4 py-2 rounded-full border border-transparent hover:border-neutral-200 hover:text-black transition whitespace-nowrap" href="#projects">PROJECTS</a>
+      <a id="nav-landing-pages" class="nav-link px-4 py-2 rounded-full border border-transparent hover:border-neutral-200 hover:text-black transition whitespace-nowrap" href="#landing-pages">MORE PROJECTS</a>
+      <a id="nav-services" class="nav-link px-4 py-2 rounded-full border border-transparent hover:border-neutral-200 hover:text-black transition whitespace-nowrap" href="#services">SERVICES</a>
+    </nav>
+
+    <!-- Right Social & Menu Links -->
+    <div class="header-social-controls flex items-center gap-1.5 md:gap-2 p-1.5 bg-white/95 border border-[#E2E2E2] rounded-full shadow-sm">
+      <!-- Instagram -->
+      <a class="social-icon w-8 h-8 rounded-full flex items-center justify-center hover:bg-neutral-100 transition text-neutral-700 hover:text-black" href="https://www.instagram.com/ariyan.inf3cted/" target="_blank" rel="noopener" title="Instagram">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect height="18" rx="5" ry="5" width="18" x="3" y="3"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+      </a>
+
+      <!-- WhatsApp -->
+      <a class="social-icon w-8 h-8 rounded-full flex items-center justify-center hover:bg-neutral-100 transition text-neutral-700 hover:text-black" href="https://wa.me/8801985025080" target="_blank" rel="noopener" title="WhatsApp">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+      </a>
+
+      <!-- Telegram -->
+      <a class="social-icon w-8 h-8 rounded-full flex items-center justify-center hover:bg-neutral-100 transition text-neutral-700 hover:text-black" href="https://t.me/NexusXModder" target="_blank" rel="noopener" title="Telegram">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="22" x2="11" y1="2" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+      </a>
+
+      <!-- GitHub -->
+      <a class="social-icon w-8 h-8 rounded-full flex items-center justify-center hover:bg-neutral-100 transition text-neutral-700 hover:text-black" href="https://github.com/NexusXModder" target="_blank" rel="noopener" title="GitHub">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Open Menu" aria-controls="mobile-drawer" aria-expanded="false" class="menu-trigger min-[1200px]:hidden w-8 h-8 rounded-full flex items-center justify-center hover:bg-neutral-100 transition text-neutral-700 ml-1">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="4" x2="20" y1="7" y2="7"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="17" y2="17"></line></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-drawer" class="mobile-drawer fixed inset-0 z-50 bg-black/60 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300 flex justify-end" aria-hidden="true">
+    <div id="mobile-drawer-content" class="mobile-drawer-content w-4/5 max-w-sm bg-white h-full p-8 flex flex-col justify-between shadow-2xl" role="dialog" aria-modal="true" aria-label="Site menu">
+      <div>
+        <div class="flex items-center justify-between pb-6 border-b border-neutral-200">
+          <span class="font-extrabold text-lg tracking-tight">NEXUSXMODDER•</span>
+          <button onclick="toggleMobileMenu()" class="w-8 h-8 rounded-full border border-neutral-300 flex items-center justify-center text-neutral-700 hover:border-black">
+            ✕
+          </button>
+        </div>
+        <nav class="flex flex-col gap-4 mt-8 text-base font-bold tracking-wider">
+          <a onclick="toggleMobileMenu()" href="#home" class="py-2 border-b border-neutral-100 hover:text-neutral-500">HOME</a>
+          <a onclick="toggleMobileMenu()" href="#about" class="py-2 border-b border-neutral-100 hover:text-neutral-500">ABOUT ME</a>
+          <a onclick="toggleMobileMenu()" href="#experience" class="py-2 border-b border-neutral-100 hover:text-neutral-500">EXPERIENCE</a>
+          <a onclick="toggleMobileMenu()" href="#projects" class="py-2 border-b border-neutral-100 hover:text-neutral-500">PROJECTS</a>
+          <a onclick="toggleMobileMenu()" href="#landing-pages" class="py-2 border-b border-neutral-100 hover:text-neutral-500">MORE PROJECTS</a>
+          <a onclick="toggleMobileMenu()" href="#services" class="py-2 border-b border-neutral-100 hover:text-neutral-500">SERVICES</a>
+          <a onclick="toggleMobileMenu()" href="/nexus-intelligence/" class="py-2 border-b border-neutral-100 hover:text-neutral-500">NEXUS INTELLIGENCE</a>
+          <a onclick="toggleMobileMenu(); openContactModal();" href="javascript:void(0)" class="py-2 text-black hover:underline">CONTACT</a>
+        </nav>
+      </div>
+      <div class="pt-6 border-t border-neutral-200">
+        <p class="text-xs uppercase tracking-widest text-neutral-400 mb-3">NEXUSXMODDER</p>
+        <p class="text-xs text-neutral-600">Web App & API Developer</p>
+        <p class="text-xs mt-3"><a href="/privacy.html" class="text-neutral-500 underline hover:text-black">Privacy Policy</a></p>
+      </div>
+    </div>
+  </div>
+  <!-- END: Navigation -->
+
+  <!-- BEGIN: Hero Section -->
+  <main class="relative max-w-[1400px] mx-auto px-6 md:px-14 pt-6 md:pt-12 pb-20 overflow-hidden" data-purpose="hero-section" id="home">
+    <!-- Big Title Header -->
+    <div class="text-center w-full mb-6 md:mb-10 relative z-0 select-none">
+      <h1 id="hero-title" class="text-[9.5vw] md:text-[8rem] lg:text-[9.5rem] font-extrabold uppercase leading-[0.85] tracking-tight">
+        <span class="block">
+          <span class="text-[#121212]">EXPLORE MY</span>
+        </span>
+        <span class="block">
+          <span class="metallic-title">PORTFOLIO</span>
+        </span>
+      </h1>
+    </div>
+
+    <!-- Center Headshot & Symmetrical Content Grid -->
+    <div class="relative grid grid-cols-1 md:grid-cols-12 items-center mt-2 md:-mt-6">
+      
+      <!-- Left Column: Designer info & Arrow -->
+      <div class="md:col-span-3 flex flex-col items-start md:items-start pl-2 md:pl-6 order-2 md:order-1 pt-6 md:pt-0">
+        <span class="text-xs font-bold tracking-wider uppercase text-neutral-800 mb-6">DEVELOPER &amp; BUILDER</span>
+        <a class="circle-btn w-14 h-14 md:w-16 md:h-16 border-neutral-300" href="#about" aria-label="Scroll to About Section">
+          <svg class="w-5 h-5 text-neutral-800 transform rotate-45" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Center Column: Stylized Black and White Headshot (in front of text) -->
+      <div class="md:col-span-6 flex justify-center order-1 md:order-2 relative z-10 -mt-16 md:-mt-36">
+        <div class="relative w-[340px] md:w-[500px] flex items-end justify-center hero-portrait-mask">
+          <img src="assets/hero_portrait.png" 
+               alt="NexusXModder — Developer" 
+               class="w-full h-auto object-contain object-bottom pointer-events-none select-none transition-transform duration-700 hover:scale-[1.02]">
+        </div>
+      </div>
+
+      <!-- Right Column: Pitch and Disciplines -->
+      <div class="md:col-span-3 flex flex-col items-start md:items-end text-left order-3 pt-6 md:pt-0 pr-2 md:pr-6 space-y-10">
+        <!-- Pitch Quote -->
+        <p class="text-[11px] md:text-xs uppercase font-medium leading-relaxed tracking-wider text-neutral-700 max-w-[220px] text-left">
+          I AM PASSIONATE ABOUT CREATING WEBSITES THAT STAND OUT FROM THE CROWD.
+        </p>
+
+        <!-- Service List with hover interaction -->
+        <div class="flex flex-col space-y-3 text-[11px] md:text-xs font-semibold tracking-widest text-neutral-600 uppercase">
+          <a href="#services" onclick="selectService(0)" class="hover:text-black hover:translate-x-1 md:hover:-translate-x-1 transition-all inline-flex items-center gap-1.5">
+            <span>UI/UX</span>
+          </a>
+          <a href="#services" onclick="selectService(1)" class="hover:text-black hover:translate-x-1 md:hover:-translate-x-1 transition-all inline-flex items-center gap-1.5">
+            <span>WEB DESIGN</span>
+          </a>
+          <a href="#services" onclick="selectService(2)" class="hover:text-black hover:translate-x-1 md:hover:-translate-x-1 transition-all inline-flex items-center gap-1.5 font-bold text-black">
+            <span>LANDING PAGE</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+  <!-- END: Hero Section -->
+
+  <!-- BEGIN: About Section (ScrollExpandMedia Component) -->
+  <section class="relative w-full bg-[#0D0D0D] text-white" id="about" style="min-height: 200vh;">
+    <div class="sticky top-0 w-full h-[100dvh] overflow-hidden flex flex-col items-center justify-start z-10">
+      <!-- Background Ambient with dynamic opacity: 1 - scrollProgress (Previous Starry Night Castle Background) -->
+      <div id="sem-bg-img" class="absolute inset-0 z-0 h-full w-full pointer-events-none transition-opacity duration-150 ease-out" style="will-change: opacity; transform: translateZ(0);">
+        <img
+          src="assets/about_starry_castle_hq.jpg?v=10"
+          alt="Monochrome Starry Night Castle Background"
+          class="w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-black/25"></div>
+      </div>
+
+      <!-- Centered Interactive Stage Container (Exact from React Component) -->
+      <div class="container mx-auto flex flex-col items-center justify-start relative z-10 w-full h-full">
+        <div class="flex flex-col items-center justify-center w-full h-[100dvh] relative">
+          
+          <!-- Expanding Media Card (Closed state: 300px x 400px, expands on scroll) -->
+          <div
+            id="sem-media-container"
+            class="absolute z-0 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 rounded-2xl overflow-hidden shadow-2xl transition-none bg-[#07090E]"
+            style="width: 300px; height: 400px; max-width: 95vw; max-height: 85vh; box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.9); border: 1px solid rgba(255,255,255,0.35); will-change: width, height; backface-visibility: hidden;"
+          >
+            <!-- Media Image Container: fits 100% of the box without any letterboxing or cropping -->
+            <div class="relative w-full h-full overflow-hidden rounded-xl flex items-center justify-center bg-[#07090E]">
+              <!-- Crisp Base Image (GPU accelerated) -->
+              <img
+                id="sem-media-img"
+                src="assets/about_floating_light_hq.png?v=14"
+                alt="NexusXModder - About"
+                class="w-full h-full object-cover rounded-xl transition-none"
+                style="transform: scale(1.02) translateZ(0); transform-origin: center; backface-visibility: hidden;"
+              />
+              <!-- Pre-blurred Layer for 120 FPS GPU-accelerated Unblur (fades out opacity smoothly on scroll) -->
+              <img
+                id="sem-media-blur"
+                src="assets/about_floating_light_hq.png?v=14"
+                alt=""
+                aria-hidden="true"
+                class="absolute inset-0 w-full h-full object-cover rounded-xl transition-none pointer-events-none"
+                style="filter: blur(18px); transform: scale(1.08) translateZ(0); transform-origin: center; opacity: 1; will-change: opacity; backface-visibility: hidden;"
+              />
+              <!-- Subtle Gradient Overlay: protects top/bottom legibility while keeping the center 100% transparent -->
+              <div id="sem-media-overlay" class="absolute inset-0 bg-gradient-to-b from-black/75 via-transparent to-black/85 rounded-xl transition-opacity duration-150 pointer-events-none"></div>
+
+              <!-- Minimal Aesthetic About Info - Perimeter Layout with Empty Center -->
+              <div
+                id="sem-media-content"
+                class="absolute inset-0 z-20 flex flex-col justify-between p-5 sm:p-7 md:p-9 pointer-events-none opacity-0 transition-all duration-300 select-none"
+              >
+                <!-- Top Perimeter: Refined Monochrome Headline -->
+                <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-white/10 pb-3">
+                  <h3 class="text-xs sm:text-sm md:text-base font-extrabold uppercase tracking-tight text-white max-w-xl">
+                    TURNING IDEAS INTO WORKING, SHIPPED SOFTWARE
+                  </h3>
+                  <span class="text-[10px] font-mono tracking-wider uppercase text-neutral-400 shrink-0">
+                    BUILDING ON THE WEB &bull; WORLDWIDE
+                  </span>
+                </div>
+
+                <!-- Center Zone: COMPLETELY OPEN & EMPTY - 100% unobscured view of artwork -->
+                <div class="flex-1 pointer-events-none min-h-[140px] md:min-h-[200px]"></div>
+
+                <!-- Bottom Perimeter: Disciplines, About Summary & Monochrome CTAs -->
+                <div class="pt-3 border-t border-white/10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                  <!-- About Me Summary & Disciplines -->
+                  <div class="max-w-xl space-y-2">
+                    <div class="flex items-center gap-2.5">
+                      <span class="text-[10px] font-bold tracking-widest uppercase text-neutral-300">DISCIPLINE &amp; CRAFT</span>
+                      <div class="h-px bg-white/15 w-6"></div>
+                      <span class="text-[10px] font-mono tracking-widest uppercase text-neutral-400">WEB APPS &bull; APIS &bull; TELEGRAM BOTS &bull; LICENSING</span>
+                    </div>
+                    <p class="text-xs sm:text-[12px] font-medium leading-relaxed tracking-wider uppercase text-neutral-300">
+                      I BUILD WEB APPS, APIS, TELEGRAM BOTS AND LICENSE/AUTH SYSTEMS. CLEAN CODE, SECURE ACCESS AND PRACTICAL DEPLOYMENTS ON NETLIFY AND RENDER.
+                    </p>
+                  </div>
+
+                  <!-- Monochrome Action Buttons -->
+                  <div class="flex items-center gap-3 shrink-0 pt-1 md:pt-0">
+                    <a href="javascript:void(0)" onclick="openContactModal()" class="pointer-events-auto px-5 py-2.5 rounded-full bg-white text-black hover:bg-neutral-200 text-xs font-bold tracking-wider uppercase transition-all duration-200 inline-flex items-center gap-2">
+                      <span>GET IN TOUCH</span>
+                      <svg class="w-3.5 h-3.5 text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg>
+                    </a>
+                    <a href="#services" class="pointer-events-auto px-5 py-2.5 rounded-full border border-neutral-500 hover:border-white text-white text-xs font-bold tracking-wider uppercase transition-all duration-200">
+                      SERVICES
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card Subtitles (Translate Outward) -->
+            <div class="flex flex-col items-center text-center relative z-10 mt-4 pointer-events-none">
+              <p id="sem-date" class="text-xl md:text-2xl text-neutral-300 font-semibold tracking-wider uppercase transition-none drop-shadow">
+                BACKGROUND &amp; VISION
+              </p>
+              <p id="sem-scroll-prompt" class="text-neutral-400 font-medium text-xs tracking-widest uppercase transition-none mt-1 drop-shadow">
+                SCROLL TO EXPAND
+              </p>
+            </div>
+          </div>
+
+          <!-- Splitting Title Header (ABOUT translates left, ME translates right) -->
+          <div class="flex items-center justify-center text-center gap-2 sm:gap-4 w-full relative z-10 pointer-events-none flex-col" style="will-change: transform; backface-visibility: hidden;">
+            <h2 id="sem-title-first" class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black text-white uppercase tracking-tight transition-none drop-shadow-2xl" style="will-change: transform, opacity;">
+              ABOUT
+            </h2>
+            <h2 id="sem-title-rest" class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black text-white uppercase tracking-tight transition-none drop-shadow-2xl" style="will-change: transform, opacity;">
+              ME
+            </h2>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- END: About Section (ScrollExpandMedia Component) -->
+
+  <!-- BEGIN: Experience Section ("Where I've Been" — Horizontal Cinematic Installation) -->
+  <section
+    class="relative w-full bg-[#070709] text-white overflow-visible"
+    data-purpose="experience-section"
+    id="experience"
+    style="height: 280vh;"
+    string="progress"
+    string-id="experience-journey"
+  >
+    <!-- Sticky 100vh Theater / Viewport Window -->
+    <div
+      id="exp-sticky-viewport"
+      class="sticky top-0 w-full h-[100dvh] overflow-hidden bg-[#070709] flex flex-col justify-between select-none"
+    >
+      <!-- Layer 0: Background Cinematic Ambience & Atmospheric Grid -->
+      <div class="absolute inset-0 pointer-events-none opacity-20">
+        <div class="absolute inset-0" style="background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px); background-size: 40px 40px;"></div>
+      </div>
+
+      <!-- Layer 0B: Massive Ambient Horizontal Running Tickers (Layered Depth) -->
+      <div class="absolute inset-0 flex flex-col justify-around pointer-events-none overflow-hidden opacity-[0.035]">
+        <!-- Upper Ticker (Drifting Left) -->
+        <div id="exp-ticker-top" class="whitespace-nowrap font-black uppercase text-[14vw] tracking-tighter will-change-transform leading-none">
+          SYSTEM BUILDER &nbsp;&nbsp; WEB APPS &nbsp;&nbsp; APIS &nbsp;&nbsp; TELEGRAM BOTS &nbsp;&nbsp; SYSTEM BUILDER &nbsp;&nbsp; WEB APPS &nbsp;&nbsp; APIS &nbsp;&nbsp; TELEGRAM BOTS &nbsp;&nbsp;
+        </div>
+        <!-- Lower Ticker (Drifting Right) -->
+        <div id="exp-ticker-bottom" class="whitespace-nowrap font-black uppercase text-[14vw] tracking-tighter will-change-transform leading-none">
+          LICENSING &nbsp;&nbsp; AUTHENTICATION &nbsp;&nbsp; DEPLOYMENT &nbsp;&nbsp; AUTOMATION &nbsp;&nbsp; LICENSING &nbsp;&nbsp; AUTHENTICATION &nbsp;&nbsp;
+        </div>
+      </div>
+
+      <!-- Top Minimalist Editorial HUD Bar -->
+      <header class="relative z-30 w-full px-6 md:px-14 pt-6 pb-4 flex items-center justify-between border-b border-white/[0.08] backdrop-blur-md bg-[#070709]/80">
+        <div class="flex items-center gap-4">
+          <span id="exp-hud-phase" class="text-[11px] font-semibold tracking-widest uppercase text-neutral-400">
+            BUILD LOG
+          </span>
+        </div>
+
+        <!-- Progress Tracker Bar (Top Hairline) -->
+        <div class="flex items-center gap-3">
+          <div class="w-24 sm:w-36 h-[2px] bg-white/10 rounded-full overflow-hidden">
+            <div id="exp-hud-progress" class="h-full bg-white transition-all duration-75 w-0"></div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Center: Massive Horizontal Spatial Canvas (Controlled by Vertical Scroll) -->
+      <div class="relative z-20 flex-1 w-full overflow-hidden flex items-center">
+        <div
+          id="exp-horizontal-stage"
+          class="flex items-center h-full will-change-transform transition-none"
+          style="width: 290vw;"
+        >
+          <!-- ================= CHAPTER 01: STARTING WITH THE WEB ================= -->
+          <div class="exp-panel flex-shrink-0 w-[95vw] md:w-[85vw] px-8 md:px-16 lg:px-24 flex flex-col justify-center">
+            <div class="max-w-3xl">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/15 bg-white/[0.04] text-[10px] font-semibold tracking-widest uppercase text-neutral-300 mb-6">
+                <span>THE EARLIER PROJECTS</span>
+              </div>
+              <h2 class="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-black uppercase tracking-tight text-white leading-[0.88] mb-8">
+                STARTING<br>WITH THE WEB
+              </h2>
+              <p class="text-base sm:text-lg md:text-xl text-neutral-300 leading-relaxed max-w-xl font-normal">
+                I tend to learn by building something and figuring it out as I go. A lot of my early work was browser-based: interactive pages, counters and small tools. I kept adding to those projects as I learned what else they could do.
+              </p>
+            </div>
+          </div>
+
+          <!-- ================= CHAPTER 02: SYSTEMS AND INTEGRATIONS ================= -->
+          <div class="exp-panel relative flex-shrink-0 w-[105vw] md:w-[100vw] px-8 md:px-16 lg:px-24 flex flex-col justify-center">
+            <div class="exp-date-bg absolute -top-8 right-12 md:right-28 text-[12vw] md:text-[14vw] font-black uppercase text-white/[0.04] tracking-tighter select-none pointer-events-none will-change-transform" data-parallax-factor="0.15">
+              BUILD LOG
+            </div>
+            <div class="relative z-10 max-w-4xl">
+              <div class="flex items-center gap-4 mb-4">
+                <span class="text-xs font-semibold tracking-widest uppercase text-neutral-400">WHAT CAME NEXT</span>
+                <span class="h-[1px] w-12 bg-white/20"></span>
+                <span class="text-xs font-bold tracking-widest uppercase text-white">BACKEND &amp; INTEGRATIONS</span>
+              </div>
+              <h3 class="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black uppercase tracking-tight text-white leading-[0.92] mb-6">
+                BEYOND<br>THE INTERFACE
+              </h3>
+              <p class="text-sm sm:text-base md:text-lg text-neutral-300 leading-relaxed max-w-2xl mb-8">
+                I got interested in what happens behind the screen as well. That led to projects like Nexus License System, a Telegram bot that works with GitHub, and Nexus Chat. Each one gave me a reason to work with APIs, authentication, databases and realtime features.
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6 border-t border-white/10 max-w-3xl mb-8">
+                <div>
+                  <div class="text-[10px] font-bold text-neutral-400 uppercase tracking-widest mb-1.5">NEXUS LICENSE</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">License keys, client IDs and a Node.js API.</div>
+                </div>
+                <div>
+                  <div class="text-[10px] font-bold text-neutral-400 uppercase tracking-widest mb-1.5">TELEGRAM + GITHUB</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">A Python bot for repository and file management.</div>
+                </div>
+                <div>
+                  <div class="text-[10px] font-bold text-neutral-400 uppercase tracking-widest mb-1.5">NEXUS CHAT</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">Username discovery and realtime private messaging.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= CHAPTER 03: PRODUCTS AND DEPLOYMENTS ================= -->
+          <div class="exp-panel relative flex-shrink-0 w-[105vw] md:w-[100vw] px-8 md:px-16 lg:px-24 flex flex-col justify-center">
+            <div class="exp-date-bg absolute -top-8 right-12 md:right-28 text-[12vw] md:text-[14vw] font-black uppercase text-white/[0.04] tracking-tighter select-none pointer-events-none will-change-transform" data-parallax-factor="0.15">
+              SHIPPED
+            </div>
+            <div class="relative z-10 max-w-4xl">
+              <div class="flex items-center gap-4 mb-4">
+                <span class="text-xs font-semibold tracking-widest uppercase text-neutral-400">CURRENT WORK</span>
+                <span class="h-[1px] w-12 bg-white/20"></span>
+                <span class="text-xs font-bold tracking-widest uppercase text-white">BUILT &amp; DEPLOYED</span>
+              </div>
+              <h3 class="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black uppercase tracking-tight text-white leading-[0.92] mb-6">
+                FROM<br>IDEA TO APP
+              </h3>
+              <p class="text-sm sm:text-base md:text-lg text-neutral-300 leading-relaxed max-w-2xl mb-8">
+                Now I try to take projects beyond a working demo. LudoVerse brings a game engine and online multiplayer together in the browser. Aether Vault explores encrypting files before upload, while the weather and NASA tools work with live public data. There is usually something left to improve, so I keep coming back to them.
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6 border-t border-white/10 max-w-3xl mb-8">
+                <div>
+                  <div class="text-[10px] font-bold text-neutral-400 uppercase tracking-widest mb-1.5">LUDOVERSE</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">TypeScript, Canvas 2D and Cloudflare multiplayer.</div>
+                </div>
+                <div>
+                  <div class="text-[10px] font-bold text-neutral-400 uppercase tracking-widest mb-1.5">AETHER VAULT</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">Client-side encryption before file upload.</div>
+                </div>
+                <div>
+                  <div class="text-[10px] font-bold text-neutral-400 uppercase tracking-widest mb-1.5">LIVE DATA TOOLS</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">Weather data and NASA’s public media archive.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Minimalist Editorial Navigation & Spatial Status Bar -->
+      <footer class="relative z-30 w-full px-6 md:px-14 py-4 flex items-center justify-between border-t border-white/[0.08] backdrop-blur-md bg-[#070709]/80">
+        <!-- Interactive Navigation Markers -->
+        <div class="flex items-center gap-2 sm:gap-4">
+          <button
+            type="button"
+            class="exp-jump-btn text-[11px] font-bold tracking-widest uppercase px-3 py-1 rounded-md border border-white/20 text-white bg-white/10 transition-all hover:bg-white/20"
+            data-target-progress="0.30"
+          >
+            BUILD LOG
+          </button>
+          <button
+            type="button"
+            class="exp-jump-btn text-[11px] font-bold tracking-widest uppercase px-3 py-1 rounded-md border border-white/5 text-neutral-500 hover:text-white transition-all hover:border-white/20"
+            data-target-progress="0.75"
+          >
+            SHIPPED
+          </button>
+        </div>
+      </footer>
+    </div>
+  </section>
+  <!-- END: Experience Section -->
+
+  <!-- BEGIN: Featured Project Showcase -->
+  <section class="project-section project-featured-section max-w-[1400px] mx-auto px-6 md:px-14" data-purpose="featured-projects" id="projects" aria-labelledby="featured-projects-title">
+    <div class="project-section-heading" data-project-reveal>
+      <div class="project-section-kicker"><span>SELECTED WORK</span><span class="project-heading-rule"></span><span>01 — 04</span></div>
+      <div class="project-heading-layout">
+        <div>
+          <h2 id="featured-projects-title" class="project-display-title">BUILT<span class="project-title-period">.</span><br>SHIPPED<span class="project-title-period">.</span></h2>
+        </div>
+        <p class="project-section-intro">A closer look at the products, tools and experiences I’ve taken from an idea to something people can use.</p>
+      </div>
+    </div>
+    <div id="featured-project-list" class="project-featured-list" aria-live="polite">
+      <div class="project-featured-skeleton" aria-hidden="true"></div>
+      <div class="project-featured-skeleton" aria-hidden="true"></div>
+    </div>
+  </section>
+  <!-- END: Featured Project Showcase -->
+
+  <!-- BEGIN: More Projects Archive -->
+  <section class="project-section project-archive-section max-w-[1400px] mx-auto px-6 md:px-14" data-purpose="more-projects" id="landing-pages" aria-labelledby="more-projects-title">
+    <div class="project-section-heading project-archive-heading" data-project-reveal>
+      <div class="project-section-kicker"><span>THE PROJECT ARCHIVE</span><span class="project-heading-rule"></span><span>02 — 04</span></div>
+      <div class="project-heading-layout">
+        <div>
+          <h2 id="more-projects-title" class="project-display-title">MORE<br>EXPLORATIONS<span class="project-title-period">.</span></h2>
+        </div>
+        <p class="project-section-intro">Smaller experiments and focused builds. Different problems, different tools, each one adding something new to the process.</p>
+      </div>
+    </div>
+    <div id="more-projects-list" class="project-archive-list" aria-live="polite">
+      <div class="project-archive-skeleton" aria-hidden="true"></div>
+      <div class="project-archive-skeleton" aria-hidden="true"></div>
+      <div class="project-archive-skeleton" aria-hidden="true"></div>
+      <div class="project-archive-skeleton" aria-hidden="true"></div>
+    </div>
+    <div class="project-archive-footer" data-project-reveal>
+      <span>END OF CURRENT ARCHIVE</span><span>MORE BUILDS IN PROGRESS <span aria-hidden="true">↗</span></span>
+    </div>
+  </section>
+  <!-- END: More Projects Archive -->
+
+  <!-- BEGIN: Services Section -->
+  <section class="max-w-[1400px] mx-auto px-6 md:px-14 py-20" data-purpose="services-section" id="services">
+    <!-- Centered Header -->
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <h2 class="text-3xl md:text-5xl font-black uppercase tracking-tight text-neutral-900 mb-4">
+        THE SERVICES WE PROVIDE
+      </h2>
+      <p class="text-xs md:text-xs uppercase font-medium leading-relaxed tracking-wider text-neutral-500">
+        CREATING VISUALLY APPEALING AND FUNCTIONAL WEBSITES TAILORED TO THE CLIENT'S NEEDS AND GOALS. PROVIDING A CONSISTENT USER EXPERIENCE ACROSS PLATFORMS.
+      </p>
+    </div>
+
+    <!-- Service Pill Rows Accordion -->
+    <div class="max-w-4xl mx-auto flex flex-col space-y-3.5">
+      
+      <!-- Item 1: UI/UX -->
+      <div id="service-0" onclick="toggleService(0)" class="accordion-item w-full flex flex-col px-6 py-4 rounded-3xl border border-neutral-300 bg-white hover:border-black transition-all cursor-pointer">
+        <div class="flex items-center justify-between">
+          <span class="item-badge w-8 h-8 rounded-full border border-neutral-300 flex items-center justify-center text-xs font-medium text-neutral-700">1</span>
+          <span class="item-title text-xs md:text-sm font-bold tracking-widest uppercase text-neutral-800">UI/UX</span>
+          <div class="item-icon w-8 h-8 rounded-full border border-neutral-300 flex items-center justify-center transition-transform">
+            <svg class="w-3.5 h-3.5 text-neutral-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </div>
+        </div>
+        <div class="accordion-content">
+          <p class="text-xs text-neutral-500 leading-relaxed max-w-2xl mb-4">
+            User research, wireframing, interactive prototyping, and usability validation. Transforming complex workflows into effortless, delightful digital experiences.
+          </p>
+          <div class="flex items-center justify-between border-t border-neutral-200 pt-3">
+            <span class="text-[11px] font-mono text-neutral-400">DELIVERABLES: USER FLOWS, WIREFRAMES, DESIGN TOKENS</span>
+            <button onclick="event.stopPropagation(); bookSpecificService('UI/UX Design');" class="text-xs font-bold underline hover:text-neutral-600">INQUIRE ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2: WEB DESIGN -->
+      <div id="service-1" onclick="toggleService(1)" class="accordion-item w-full flex flex-col px-6 py-4 rounded-3xl border border-neutral-300 bg-white hover:border-black transition-all cursor-pointer">
+        <div class="flex items-center justify-between">
+          <span class="item-badge w-8 h-8 rounded-full border border-neutral-300 flex items-center justify-center text-xs font-medium text-neutral-700">2</span>
+          <span class="item-title text-xs md:text-sm font-bold tracking-widest uppercase text-neutral-800">WEB DESIGN</span>
+          <div class="item-icon w-8 h-8 rounded-full border border-neutral-300 flex items-center justify-center transition-transform">
+            <svg class="w-3.5 h-3.5 text-neutral-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </div>
+        </div>
+        <div class="accordion-content">
+          <p class="text-xs text-neutral-500 leading-relaxed max-w-2xl mb-4">
+            Bespoke web aesthetics with flawless responsive layouts, typography hierarchy, high-contrast dark modes, and crisp interactive animations.
+          </p>
+          <div class="flex items-center justify-between border-t border-neutral-200 pt-3">
+            <span class="text-[11px] font-mono text-neutral-400">DELIVERABLES: FULL RESPONSIVE WEB DESIGNS, FIGMA SYSTEM</span>
+            <button onclick="event.stopPropagation(); bookSpecificService('Web Design');" class="text-xs font-bold underline hover:text-neutral-600">INQUIRE ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3: LANDING PAGE DESIGN (Active by default) -->
+      <div id="service-2" onclick="toggleService(2)" class="accordion-item active w-full flex flex-col px-6 py-4 rounded-3xl bg-black text-white shadow-xl cursor-pointer transition-all transform scale-[1.01]">
+        <div class="flex items-center justify-between">
+          <span class="item-badge w-8 h-8 rounded-full border border-neutral-700 flex items-center justify-center text-xs font-medium text-neutral-300">3</span>
+          <span class="item-title text-xs md:text-sm font-bold tracking-widest uppercase text-white">LANDING PAGE DESIGN</span>
+          <div class="item-icon w-8 h-8 rounded-full border border-neutral-700 flex items-center justify-center transition-transform rotate-90">
+            <svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </div>
+        </div>
+        <div class="accordion-content">
+          <p class="text-xs text-neutral-300 leading-relaxed max-w-2xl mb-4">
+            High-converting editorial landing pages tailored for startups, product launches, and personal brands. Engineered to capture attention and boost conversions.
+          </p>
+          <div class="flex items-center justify-between border-t border-neutral-800 pt-3">
+            <span class="text-[11px] font-mono text-neutral-400">DELIVERABLES: COPYWRITING STRUCTURE, CUSTOM 3D/GRAPHICS, WEBFLOW CODE</span>
+            <button onclick="event.stopPropagation(); bookSpecificService('Landing Page Design');" class="text-xs font-bold underline text-white hover:text-neutral-300">INQUIRE ↗</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- END: Services Section -->
+
+  <!-- BEGIN: Contact footer -->
+  <footer id="contact" class="w-full bg-[#0D0D0D] text-white pt-20 pb-10 mt-12">
+    <div class="max-w-[1100px] mx-auto px-6 md:px-14 grid grid-cols-1 md:grid-cols-2 gap-12">
+
+      <!-- Left: intro and direct links -->
+      <div>
+        <p class="text-[10px] font-bold tracking-widest uppercase text-neutral-500 mb-3">Contact</p>
+        <h2 class="text-3xl md:text-4xl font-black uppercase tracking-tight mb-4">Let's work together</h2>
+        <p class="text-sm text-neutral-400 leading-relaxed max-w-md mb-8">
+          Have a web app, an API, a Telegram bot or a license system in mind? Send a message and I will get back to you.
+        </p>
+        <div class="flex flex-wrap gap-2.5">
+          <a href="https://t.me/NexusXModder" target="_blank" rel="noopener" class="px-5 py-2 rounded-full border border-neutral-700 hover:border-neutral-400 text-xs font-medium tracking-wider uppercase transition text-neutral-300 hover:text-white">Telegram</a>
+          <a href="https://wa.me/8801985025080" target="_blank" rel="noopener" class="px-5 py-2 rounded-full border border-neutral-700 hover:border-neutral-400 text-xs font-medium tracking-wider uppercase transition text-neutral-300 hover:text-white">WhatsApp</a>
+          <a href="https://www.instagram.com/ariyan.inf3cted/" target="_blank" rel="noopener" class="px-5 py-2 rounded-full border border-neutral-700 hover:border-neutral-400 text-xs font-medium tracking-wider uppercase transition text-neutral-300 hover:text-white">Instagram</a>
+          <a href="https://github.com/NexusXModder" target="_blank" rel="noopener" class="px-5 py-2 rounded-full border border-neutral-700 hover:border-neutral-400 text-xs font-medium tracking-wider uppercase transition text-neutral-300 hover:text-white">GitHub</a>
+        </div>
+      </div>
+
+      <!-- Right: message form (sent to email via Formspree) -->
+      <form id="contact-form" action="/api/contact" method="POST" class="space-y-4">
+        <input type="hidden" name="_subject" value="New message from NexusXModder portfolio">
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="cf-name" class="block text-[11px] font-semibold tracking-wider uppercase text-neutral-400 mb-1.5">Name</label>
+            <input id="cf-name" type="text" name="name" required maxlength="100" placeholder="Your name" class="w-full px-4 py-2.5 rounded-xl bg-[#161616] border border-neutral-800 focus:border-neutral-500 focus:outline-none text-sm text-white placeholder-neutral-600">
+          </div>
+          <div>
+            <label for="cf-email" class="block text-[11px] font-semibold tracking-wider uppercase text-neutral-400 mb-1.5">Email</label>
+            <input id="cf-email" type="email" name="email" required maxlength="150" placeholder="you@example.com" class="w-full px-4 py-2.5 rounded-xl bg-[#161616] border border-neutral-800 focus:border-neutral-500 focus:outline-none text-sm text-white placeholder-neutral-600">
+          </div>
+        </div>
+        <div>
+          <label for="cf-message" class="block text-[11px] font-semibold tracking-wider uppercase text-neutral-400 mb-1.5">Message</label>
+          <textarea id="cf-message" name="message" rows="5" required maxlength="2000" placeholder="Tell me about your project..." class="w-full px-4 py-2.5 rounded-xl bg-[#161616] border border-neutral-800 focus:border-neutral-500 focus:outline-none text-sm text-white placeholder-neutral-600"></textarea>
+        </div>
+        <div class="rounded-2xl border border-neutral-800 bg-[#111] px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div class="flex flex-col gap-2 min-w-0">
+            <div id="contact-turnstile" class="min-h-[58px] flex items-center"></div>
+            <p id="contact-verification-status" class="text-[10px] tracking-[.16em] uppercase text-neutral-500 flex items-center gap-2" role="status" aria-live="polite">
+              <span class="contact-verify-spinner inline-block h-2.5 w-2.5 rounded-full border border-neutral-500 border-t-transparent animate-spin" aria-hidden="true"></span>
+              Preparing secure verification
+            </p>
+          </div>
+          <button type="submit" id="contact-submit" disabled class="px-7 py-2.5 rounded-full bg-white text-black hover:bg-neutral-200 text-xs font-bold tracking-wider uppercase transition disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-white">Send message <span aria-hidden="true">↗</span></button>
+        </div>
+        <p id="contact-status" class="text-xs text-neutral-400 min-h-4" role="status" aria-live="polite"></p>
+        <p class="text-[11px] text-neutral-600 leading-relaxed">By sending this form you agree to the <a href="privacy.html" class="underline hover:text-neutral-400">Privacy Policy</a>.</p>
+      </form>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="max-w-[1100px] mx-auto px-6 md:px-14 mt-16 pt-6 border-t border-neutral-900 flex flex-col md:flex-row items-center justify-between gap-3 text-[11px] text-neutral-600">
+      <div>&copy; 2026 NexusXModder. All rights reserved.</div>
+      <a href="privacy.html" class="hover:text-neutral-400 transition">Privacy Policy</a>
+    </div>
+  </footer>
+  <!-- END: Contact footer -->
+
+  <!-- MODAL: Dark iOS-inspired contact confirmation -->
+  <div id="contact-success-modal" hidden class="fixed inset-0 z-[80] flex items-center justify-center opacity-0 pointer-events-none p-5" aria-hidden="true">
+    <section id="contact-success-card" role="alertdialog" aria-modal="true" aria-labelledby="contact-success-title" aria-describedby="contact-success-description" class="w-full max-w-[390px] overflow-hidden rounded-[24px] text-center">
+      <div class="px-7 pt-7 pb-6 sm:px-9">
+        <h2 id="contact-success-title" class="text-[19px] leading-[1.3] font-semibold">Message sent</h2>
+        <p id="contact-success-description" class="mt-2 text-[14px] leading-[1.55] font-normal">Your message has been delivered successfully. Thank you for reaching out.</p>
+      </div>
+      <button id="contact-success-dismiss" type="button" class="w-full min-h-[54px] focus:outline-none focus-visible:bg-white/[.08]">Understood</button>
+    </section>
+  </div>
+
+  <!-- MODAL: Project Detail Modal -->
+  <div id="project-modal" onclick="if(event.target === this) closeProjectModal()" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md opacity-0 pointer-events-none flex items-center justify-center p-4">
+    <div id="project-modal-card" class="bg-white rounded-[32px] max-w-2xl w-full max-h-[90vh] overflow-y-auto no-scrollbar p-6 sm:p-8 md:p-9 shadow-2xl border border-neutral-100 opacity-0 scale-[0.94] translate-y-4 relative">
+      <div class="relative text-center pb-4 mb-5 border-b border-neutral-100">
+        <span id="modal-project-category" class="block text-[11px] font-bold tracking-widest uppercase text-neutral-400 mb-1">CATEGORY</span>
+        <h3 id="modal-project-title" class="text-2xl sm:text-3xl font-black uppercase text-neutral-900 tracking-tight">PROJECT TITLE</h3>
+        <button onclick="closeProjectModal()" class="absolute right-0 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full border border-neutral-200 flex items-center justify-center text-neutral-500 hover:border-black hover:text-black hover:bg-neutral-50 transition-colors" aria-label="Close modal">✕</button>
+      </div>
+      <div id="modal-project-body" class="space-y-5 text-sm text-neutral-700">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Cart Drawer / Modal -->
+  <div id="cart-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300 flex items-center justify-center p-4">
+    <div id="cart-modal-card" class="bg-white rounded-3xl max-w-md w-full p-6 md:p-8 shadow-2xl transform scale-95 transition-transform duration-300">
+      <div class="flex justify-between items-center border-b border-neutral-200 pb-4 mb-4">
+        <h3 class="text-lg font-black uppercase text-neutral-900">SHOPPING BAG</h3>
+        <button onclick="closeCartModal()" class="w-8 h-8 rounded-full border border-neutral-300 flex items-center justify-center text-neutral-600 hover:border-black hover:text-black">✕</button>
+      </div>
+      <div id="cart-items" class="py-4 space-y-3 min-h-[120px] max-h-[300px] overflow-y-auto">
+        <p class="text-xs text-neutral-400 text-center py-8">Your bag is empty.</p>
+      </div>
+      <div class="border-t border-neutral-200 pt-4 mt-2">
+        <div class="flex justify-between items-center font-bold text-sm mb-4">
+          <span>SUBTOTAL</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+        <button onclick="checkoutCart()" class="w-full py-3 bg-black text-white rounded-xl text-xs font-bold tracking-widest uppercase hover:bg-neutral-800 transition">
+          PROCEED TO CHECKOUT
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT: Comprehensive Interactivity -->
+  <script>
+    // Cart state
+    let cart = [];
+
+    // Project data details
+    const projectsData = {
+      solar: {
+        category: 'APP DESIGN',
+        title: 'SOLAR PANEL MOBILE APP',
+        description: 'An intelligent energy management application that allows users to monitor real-time photovoltaic output, battery reserve statuses, and grid export rates.',
+        deliverables: ['Real-time IoT Telemetry Interface', 'Dark Mode High-Contrast UI', 'Custom Interactive Solar Graphs', 'Battery Degradation Predictor'],
+        tools: ['Figma', 'React Native', 'Tailwind', 'SwiftUI'],
+        stats: '428.4 kWh daily monitoring capacity with 99.8% precision telemetry.'
+      },
+      furniture: {
+        category: 'FURNITURE APP',
+        title: 'OUR GROUNDBREAKING FURNITURE',
+        description: 'A minimalist architectural furniture e-commerce experience designed for curated designer objects, featuring augmented reality preview and fluid one-tap checkout.',
+        deliverables: ['Editorial Product Showcase', 'Minimal Cart Flow', 'Haptic Interactions', 'AR Object Viewer'],
+        tools: ['Figma', 'Three.js', 'Next.js', 'Stripe'],
+        stats: 'Featured piece: Hand-carved Wood Chair ($140.00).'
+      },
+      atelier: {
+        category: 'WEB DESIGN',
+        title: 'ATELIER MONOCHROME STUDIO',
+        description: 'A bespoke editorial web portfolio for an international Scandinavian architecture practice. Built with subtle typography gradients, fluid scroll interactions, and monolithic layout grids.',
+        deliverables: ['Editorial Layout System', 'Custom Typography Styling', 'Full Responsive CMS', 'Scroll-linked Animations'],
+        tools: ['Figma', 'Webflow', 'GSAP', 'Barba.js'],
+        stats: 'Awarded Site of the Day for Editorial Excellence.'
+      },
+      nexus: {
+        category: 'WEB APPLICATION',
+        title: 'NEXUS AI ANALYTICS PLATFORM',
+        description: 'A mission-critical observability and analytics console for distributed systems. Real-time telemetry, cluster health maps, and predictive query cost forecasting.',
+        deliverables: ['Real-time Stream Canvas', 'Data Visualization System', 'Keyboard-Driven Command Palette', 'Micro-interactions'],
+        tools: ['React', 'TypeScript', 'Tailwind', 'D3.js'],
+        stats: 'Processes over 1.2M queries per second at 12ms average latency.'
+      }
+    };
+
+    // Filter projects
+    function filterProjects(filter) {
+      const tabs = {
+        all: document.getElementById('filter-all'),
+        web: document.getElementById('filter-web'),
+        landing: document.getElementById('filter-landing')
+      };
+
+      Object.keys(tabs).forEach(k => {
+        if (!tabs[k]) return;
+        if (k === filter) {
+          tabs[k].className = 'filter-tab px-6 py-2.5 rounded-full bg-black text-white text-xs font-semibold tracking-wider uppercase shadow-sm transition';
+        } else {
+          tabs[k].className = 'filter-tab px-6 py-2.5 rounded-full bg-white border border-neutral-300 text-neutral-700 hover:border-black text-xs font-semibold tracking-wider uppercase transition';
+        }
+      });
+
+      const cards = document.querySelectorAll('.project-card');
+      cards.forEach(card => {
+        if (filter === 'all') {
+          card.style.display = 'flex';
+        } else if (filter === 'web') {
+          card.style.display = card.classList.contains('web-project') ? 'flex' : 'none';
+        } else if (filter === 'landing') {
+          card.style.display = card.classList.contains('landing-project') ? 'flex' : 'none';
+        }
+      });
+    }
+
+    // Services Accordion Logic
+    function toggleService(index) {
+      const items = document.querySelectorAll('.accordion-item');
+      items.forEach((item, i) => {
+        const badge = item.querySelector('.item-badge');
+        const title = item.querySelector('.item-title');
+        const icon = item.querySelector('.item-icon');
+        const iconSvg = icon.querySelector('svg');
+
+        if (i === index) {
+          const isActive = item.classList.contains('active');
+          if (isActive && items.length > 1) {
+            // Optional: toggle off or keep active
+          } else {
+            item.classList.add('active', 'bg-black', 'text-white', 'shadow-xl', 'scale-[1.01]');
+            item.classList.remove('bg-white', 'text-neutral-800', 'border-neutral-300');
+            badge.className = 'item-badge w-8 h-8 rounded-full border border-neutral-700 flex items-center justify-center text-xs font-medium text-neutral-300';
+            title.className = 'item-title text-xs md:text-sm font-bold tracking-widest uppercase text-white';
+            icon.className = 'item-icon w-8 h-8 rounded-full border border-neutral-700 flex items-center justify-center transition-transform rotate-90';
+            iconSvg.className = 'w-3.5 h-3.5 text-white';
+          }
+        } else {
+          item.classList.remove('active', 'bg-black', 'text-white', 'shadow-xl', 'scale-[1.01]');
+          item.classList.add('bg-white', 'text-neutral-800', 'border-neutral-300');
+          badge.className = 'item-badge w-8 h-8 rounded-full border border-neutral-300 flex items-center justify-center text-xs font-medium text-neutral-700';
+          title.className = 'item-title text-xs md:text-sm font-bold tracking-widest uppercase text-neutral-800';
+          icon.className = 'item-icon w-8 h-8 rounded-full border border-neutral-300 flex items-center justify-center transition-transform rotate-0';
+          iconSvg.className = 'w-3.5 h-3.5 text-neutral-700';
+        }
+      });
+    }
+
+    function selectService(index) {
+      const items = document.querySelectorAll('.accordion-item');
+      if (items && items[index]) {
+        toggleService(index);
+      }
+    }
+
+    function bookSpecificService(serviceName) {
+      openContactModal();
+      const select = document.getElementById('contact-service');
+      if (select) {
+        for (let i = 0; i < select.options.length; i++) {
+          if (select.options[i].text.includes(serviceName) || select.options[i].value.includes(serviceName)) {
+            select.selectedIndex = i;
+            break;
+          }
+        }
+      }
+    }
+
+    // Modal Handlers
+    function openProjectModal(itemOrKey) {
+      let data = null;
+      if (typeof itemOrKey === 'object' && itemOrKey !== null) {
+        data = itemOrKey;
+      } else {
+        data = projectsData[itemOrKey];
+      }
+      if (!data) return;
+
+      const category = data.subtitle || data.category || 'FEATURED PROJECT';
+      const title = data.title || 'PROJECT DETAILS';
+      document.getElementById('modal-project-category').innerText = category;
+      document.getElementById('modal-project-title').innerText = title;
+      
+      let html = '';
+      if (data.src) {
+        html += `
+          <div class="w-full h-52 sm:h-64 rounded-2xl overflow-hidden border border-neutral-200/80 bg-neutral-100 shadow-inner">
+            <img src="${data.src}" alt="${data.alt || title}" class="w-full h-full object-cover object-top" />
+          </div>
+        `;
+      }
+      if (data.description) {
+        html += `<p class="text-neutral-600 leading-relaxed font-normal text-sm sm:text-base text-center max-w-xl mx-auto">${data.description}</p>`;
+      }
+      if (data.stats) {
+        html += `
+          <div class="bg-neutral-50 p-4 rounded-2xl border border-neutral-200 text-center">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-neutral-500 mb-1">Key Highlights</p>
+            <p class="text-xs text-neutral-800 font-medium">${data.stats}</p>
+          </div>
+        `;
+      }
+      if (data.deliverables && data.deliverables.length) {
+        html += `
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-black mb-2 text-center">Key Deliverables</h4>
+            <ul class="list-disc pl-5 space-y-1 text-xs text-neutral-600 max-w-md mx-auto">
+              ${data.deliverables.map(d => `<li>${d}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }
+      if (data.tools && data.tools.length) {
+        html += `
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-black mb-2 text-center">Technologies & Stack</h4>
+            <div class="flex flex-wrap justify-center gap-2">
+              ${data.tools.map(t => `<span class="px-3 py-1 bg-neutral-100 border border-neutral-200 text-neutral-800 text-[10px] font-semibold rounded-full uppercase">${t}</span>`).join('')}
+            </div>
+          </div>
+        `;
+      }
+      if (data.link) {
+        html += `
+          <div class="pt-2 flex justify-center items-center">
+            <a href="${data.link}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-black text-white text-xs font-bold uppercase tracking-wider hover:bg-neutral-800 transition-all shadow-md hover:shadow-xl hover:scale-105 active:scale-95">
+              Visit Live Website ↗
+            </a>
+          </div>
+        `;
+      }
+
+      if (data.github) {
+        html += `
+          <div class="pt-1 flex justify-center items-center">
+            <a href="${data.github}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full border border-neutral-300 text-neutral-900 text-xs font-bold uppercase tracking-wider hover:border-black transition-all">
+              View on GitHub ↗
+            </a>
+          </div>
+        `;
+      }
+
+      document.getElementById('modal-project-body').innerHTML = html;
+
+      const modal = document.getElementById('project-modal');
+      const card = document.getElementById('project-modal-card');
+      if (!modal || !card) return;
+
+      modal.classList.remove('pointer-events-none');
+      void modal.offsetWidth; // Force reflow so transition starts cleanly
+      requestAnimationFrame(() => {
+        modal.classList.remove('opacity-0');
+        card.classList.remove('opacity-0', 'scale-[0.94]', 'translate-y-4');
+        card.classList.add('opacity-100', 'scale-100', 'translate-y-0');
+      });
+    }
+    window.openProjectModal = openProjectModal;
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      const card = document.getElementById('project-modal-card');
+      if (!modal || !card) return;
+
+      modal.classList.add('opacity-0');
+      card.classList.remove('opacity-100', 'scale-100', 'translate-y-0');
+      card.classList.add('opacity-0', 'scale-[0.94]', 'translate-y-4');
+      setTimeout(() => {
+        if (modal.classList.contains('opacity-0')) {
+          modal.classList.add('pointer-events-none');
+        }
+      }, 400);
+    }
+
+    // Contact opens Telegram directly
+    function openContactModal() {
+      window.open('https://t.me/NexusXModder', '_blank', 'noopener');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const modal = document.getElementById('project-modal');
+        if (modal && !modal.classList.contains('pointer-events-none')) {
+          closeProjectModal();
+        }
+      }
+    });
+
+    // Cart Handlers
+    function addToCart(title, price) {
+      cart.push({ title, price, id: Date.now() });
+      updateCartUI();
+      showToast(`Added ${title} ($${price.toFixed(2)}) to your bag.`);
+    }
+
+    function updateCartUI() {
+      const badge = document.getElementById('cart-badge');
+      if (cart.length > 0) {
+        badge.innerText = cart.length;
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+
+      const list = document.getElementById('cart-items');
+      const totalEl = document.getElementById('cart-total');
+      if (cart.length === 0) {
+        list.innerHTML = `<p class="text-xs text-neutral-400 text-center py-8">Your bag is empty.</p>`;
+        totalEl.innerText = '$0.00';
+      } else {
+        let total = 0;
+        list.innerHTML = cart.map((item, idx) => {
+          total += item.price;
+          return `
+            <div class="flex items-center justify-between p-3 bg-neutral-50 rounded-xl border border-neutral-200">
+              <div>
+                <p class="text-xs font-bold text-black uppercase">${item.title}</p>
+                <p class="text-xs text-neutral-500 font-mono">$${item.price.toFixed(2)}</p>
+              </div>
+              <button onclick="removeFromCart(${idx})" class="text-xs text-red-500 hover:underline">Remove</button>
+            </div>
+          `;
+        }).join('');
+        totalEl.innerText = `$${total.toFixed(2)}`;
+      }
+    }
+
+    function removeFromCart(idx) {
+      cart.splice(idx, 1);
+      updateCartUI();
+    }
+
+    function openCartModal() {
+      updateCartUI();
+      const modal = document.getElementById('cart-modal');
+      const card = document.getElementById('cart-modal-card');
+      modal.classList.remove('opacity-0', 'pointer-events-none');
+      card.classList.remove('scale-95');
+      card.classList.add('scale-100');
+    }
+
+    function closeCartModal() {
+      const modal = document.getElementById('cart-modal');
+      const card = document.getElementById('cart-modal-card');
+      modal.classList.add('opacity-0', 'pointer-events-none');
+      card.classList.remove('scale-100');
+      card.classList.add('scale-95');
+    }
+
+    function checkoutCart() {
+      if (cart.length === 0) {
+        showToast('Your bag is currently empty.');
+        return;
+      }
+      closeCartModal();
+      showToast('Redirecting to secure checkout...');
+      setTimeout(() => {
+        cart = [];
+        updateCartUI();
+        showToast('Order confirmed! Thank you for supporting designer craftsmanship.');
+      }, 1000);
+    }
+
+    // Interactive micro-interactions
+    function toggleHeart(btn) {
+      if (btn.innerText === '♡') {
+        btn.innerText = '♥';
+        btn.classList.add('text-red-500');
+        btn.classList.remove('text-neutral-400');
+        showToast('Added Wood Chair to saved items.');
+      } else {
+        btn.innerText = '♡';
+        btn.classList.remove('text-red-500');
+        btn.classList.add('text-neutral-400');
+      }
+    }
+
+    function triggerSolarAction() {
+      const kwh = document.getElementById('solar-kwh');
+      if (kwh) {
+        kwh.innerText = (parseFloat(kwh.innerText) + 0.8).toFixed(1) + ' kWh';
+      }
+      showToast('Live solar telemetry synchronized (+0.8 kWh).');
+    }
+
+    function copyContactEmail() {
+      const email = 'hello@example.com';
+      navigator.clipboard?.writeText(email);
+      showToast('Copied email: hello@example.com');
+    }
+
+    function toggleMobileMenu(forceState) {
+      const drawer = document.getElementById('mobile-drawer');
+      const content = document.getElementById('mobile-drawer-content');
+      const button = document.getElementById('mobile-menu-btn');
+      if (!drawer || !content) return;
+      const currentlyOpen = drawer.classList.contains('is-open');
+      const shouldOpen = typeof forceState === 'boolean' ? forceState : !currentlyOpen;
+
+      if (shouldOpen && button) {
+        const buttonRect = button.getBoundingClientRect();
+        const panelRect = content.getBoundingClientRect();
+        const originX = buttonRect.left + buttonRect.width / 2 - panelRect.left;
+        const originY = buttonRect.top + buttonRect.height / 2 - panelRect.top;
+        content.style.setProperty('--menu-origin-x', originX + 'px');
+        content.style.setProperty('--menu-origin-y', originY + 'px');
+      }
+
+      drawer.classList.toggle('is-open', shouldOpen);
+      drawer.classList.toggle('opacity-0', !shouldOpen);
+      drawer.classList.toggle('pointer-events-none', !shouldOpen);
+      drawer.setAttribute('aria-hidden', String(!shouldOpen));
+      button?.setAttribute('aria-expanded', String(shouldOpen));
+      button?.setAttribute('aria-label', shouldOpen ? 'Close Menu' : 'Open Menu');
+      document.body.classList.toggle('overflow-hidden', shouldOpen);
+    }
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') toggleMobileMenu(false);
+    });
+    document.getElementById('mobile-drawer')?.addEventListener('click', (event) => {
+      if (event.target.id === 'mobile-drawer') toggleMobileMenu(false);
+    });
+
+    // Toast notification helper
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'bg-black text-white px-5 py-3 rounded-full text-xs font-semibold shadow-2xl flex items-center gap-2 transform translate-y-4 opacity-0 transition-all duration-300 pointer-events-auto border border-neutral-700';
+      toast.innerHTML = `<span>●</span><span>${message}</span>`;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.classList.remove('translate-y-4', 'opacity-0');
+      }, 10);
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-4', 'opacity-0');
+        setTimeout(() => toast.remove(), 300);
+      }, 3500);
+    }
+
+
+
+    // Initialize application
+    function initApp() {
+
+      const sections = document.querySelectorAll('section[id], main[id]');
+      const navLinks = {
+        'home': document.getElementById('nav-home'),
+        'about': document.getElementById('nav-about'),
+        'experience': document.getElementById('nav-experience'),
+        'projects': document.getElementById('nav-projects'),
+        'landing-pages': document.getElementById('nav-landing-pages'),
+        'services': document.getElementById('nav-services')
+      };
+
+      const desktopNav = document.getElementById('desktop-navigation');
+      const glider = desktopNav?.querySelector('.nav-glider');
+      let activeNavLink = navLinks.home;
+
+      const moveGlider = (link) => {
+        if (!desktopNav || !glider || !link) return;
+        activeNavLink = link;
+        glider.style.width = link.offsetWidth + 'px';
+        glider.style.transform = 'translate3d(' + link.offsetLeft + 'px,0,0)';
+        Object.values(navLinks).forEach(item => {
+          if (!item) return;
+          const active = item === link;
+          item.classList.toggle('is-active', active);
+          item.setAttribute('aria-current', active ? 'page' : 'false');
+        });
+      };
+
+      Object.values(navLinks).forEach(link => {
+        link?.addEventListener('click', () => moveGlider(link));
+      });
+      requestAnimationFrame(() => moveGlider(navLinks.home));
+      window.addEventListener('resize', () => moveGlider(activeNavLink), { passive: true });
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          const id = entry.target.getAttribute('id');
+          if (navLinks[id]) moveGlider(navLinks[id]);
+        });
+      }, { rootMargin: '-20% 0px -60% 0px' });
+
+      sections.forEach(s => observer.observe(s));
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initApp);
+    } else {
+      initApp();
+    }
+  </script>
+
+  <!-- Project showcase: progressive image loading and responsive project layouts -->
+  <script type="module" src="./project-showcase.js"></script>
+  <script type="module" src="./scroll-expand-media.js"></script>
+  <script type="module" src="./experience-section.js"></script>
+  <!-- Header typewriter (no dependencies, no build step) -->
+  <script type="module">
+    import { initTypeHero } from './swarm/type-hero.js';
+    function startTypeHero() {
+      const slot = document.getElementById('swarm-hero');
+      if (slot) window.typeHero = initTypeHero(slot);
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', startTypeHero);
+    } else {
+      startTypeHero();
+    }
+  </script>
+  <script>
+    // Contact form: verify on the server, then forward to Formspree.
+    (function () {
+      const form = document.getElementById('contact-form');
+      if (!form) return;
+
+      const status = document.getElementById('contact-status');
+      const verificationStatus = document.getElementById('contact-verification-status');
+      const submit = document.getElementById('contact-submit');
+      const successModal = document.getElementById('contact-success-modal');
+      const successCard = document.getElementById('contact-success-card');
+      const successDismiss = document.getElementById('contact-success-dismiss');
+      let widgetId = null;
+      let token = '';
+      let submitting = false;
+
+      function openSuccessModal() {
+        if (!successModal || !successCard) return;
+        successModal.hidden = false;
+        successModal.setAttribute('aria-hidden', 'false');
+        requestAnimationFrame(() => {
+          successModal.classList.remove('opacity-0', 'pointer-events-none');
+          requestAnimationFrame(() => {
+            successCard.classList.add('is-open');
+            successDismiss?.focus();
+          });
+        });
+      }
+
+      function closeSuccessModal() {
+        if (!successModal || !successCard) return;
+        successCard.classList.remove('is-open');
+        successModal.classList.add('opacity-0', 'pointer-events-none');
+        successModal.setAttribute('aria-hidden', 'true');
+        window.setTimeout(() => { successModal.hidden = true; }, 540);
+      }
+
+      successDismiss?.addEventListener('click', closeSuccessModal);
+      successModal?.addEventListener('click', (event) => {
+        if (event.target === successModal) closeSuccessModal();
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && successModal && !successModal.hidden) closeSuccessModal();
+      });
+
+      function setVerificationState(state, message) {
+        verificationStatus.dataset.state = state;
+        const spinner = verificationStatus.querySelector('.contact-verify-spinner');
+        spinner.hidden = state !== 'loading';
+        spinner.classList.toggle('hidden', state !== 'loading');
+        verificationStatus.lastChild.textContent = ' ' + message;
+      }
+
+      function setSubmitEnabled() {
+        submit.disabled = submitting || !token;
+      }
+
+      function resetVerification() {
+        token = '';
+        setVerificationState('loading', 'Refreshing secure verification');
+        setSubmitEnabled();
+        if (window.turnstile && widgetId !== null) {
+          try { window.turnstile.reset(widgetId); }
+          catch (_) { setVerificationState('error', 'Verification unavailable · Refresh page'); }
+        }
+      }
+
+      window.onContactTurnstileSuccess = (value) => {
+        if (typeof value !== 'string' || !value || value.length > 2048) {
+          setVerificationState('error', 'Verification unavailable · Refresh page');
+          return;
+        }
+        token = value;
+        setVerificationState('ready', 'Verification complete');
+        setSubmitEnabled();
+      };
+
+      window.onContactTurnstileExpired = () => {
+        token = '';
+        setVerificationState('loading', 'Refreshing secure verification');
+        setSubmitEnabled();
+      };
+
+      window.onContactTurnstileError = () => {
+        token = '';
+        setVerificationState('error', 'Verification unavailable · Refresh page');
+        setSubmitEnabled();
+      };
+
+      window.onContactTurnstileApiReady = () => {
+        if (!window.turnstile || widgetId !== null) return;
+        widgetId = window.turnstile.render('#contact-turnstile', {
+          sitekey: '0x4AAAAAAF3xnX9L1tpB87bC',
+          theme: 'dark',
+          size: 'flexible',
+          action: 'contact',
+          'response-field': false,
+          callback: window.onContactTurnstileSuccess,
+          'expired-callback': window.onContactTurnstileExpired,
+          'error-callback': window.onContactTurnstileError,
+        });
+      };
+
+      window.addEventListener('error', (event) => {
+        if (event.target && event.target.tagName === 'SCRIPT' &&
+            String(event.target.src || '').includes('challenges.cloudflare.com/turnstile/')) {
+          token = '';
+          setVerificationState('error', 'Verification unavailable · Refresh page');
+          setSubmitEnabled();
+        }
+      }, true);
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        if (submitting || !token) return;
+        if (!form.reportValidity()) return;
+
+        submitting = true;
+        const submittedToken = token;
+        setSubmitEnabled();
+        status.textContent = 'Sending securely…';
+
+        const payload = Object.fromEntries(new FormData(form).entries());
+        payload.turnstileToken = submittedToken;
+
+        try {
+          const response = await fetch('/api/contact', {
+            method: 'POST',
+            credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify(payload),
+            signal: AbortSignal.timeout(15000),
+          });
+          const result = await response.json().catch(() => ({}));
+          if (!response.ok || result.ok !== true) {
+            throw new Error(result.error || 'Message could not be sent.');
+          }
+          form.reset();
+          status.textContent = '';
+          status.dataset.state = 'success';
+          openSuccessModal();
+        } catch (_) {
+          status.textContent = 'Could not send right now. Please try again or reach me on Telegram.';
+          status.dataset.state = 'error';
+        } finally {
+          submitting = false;
+          resetVerification();
+          setSubmitEnabled();
+        }
+      });
+    })();
+  </script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onContactTurnstileApiReady" async defer></script>
+  <!-- Privacy-friendly visitor analytics (see privacy.html). Sends events to /api/track. -->
+  <script src="./analytics.js" defer></script>
+</body>
+</html>

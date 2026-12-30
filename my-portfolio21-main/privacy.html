@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#FAFAFA">
+<title>Privacy Policy — NexusXModder</title>
+<meta name="description" content="The privacy practices that apply when you visit the NexusXModder portfolio or send an enquiry.">
+<link rel="canonical" href="https://nexusxmodder.is-a.dev/privacy.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--page:#FAFAFA;--ink:#121212;--muted:#737373;--line:#E5E5E5;--soft:#F2F2F2;--white:#fff;--ease:cubic-bezier(.16,1,.3,1);--max:1240px}
+*{box-sizing:border-box}
+html{background:var(--page);scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--page);color:var(--ink);font-family:'Plus Jakarta Sans',Inter,system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-underline-offset:4px}
+.shell{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+.site-header{position:relative;z-index:5;width:min(1400px,100%);margin:auto;padding:24px clamp(24px,4vw,56px) 18px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.wordmark{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-size:19px;font-weight:800;letter-spacing:-.065em;white-space:nowrap}
+.wordmark-dot{width:7px;height:7px;border-radius:50%;background:#111;transition:transform .25s var(--ease)}
+.wordmark:hover .wordmark-dot{transform:scale(1.55)}
+.header-nav{display:flex;align-items:center;gap:4px;padding:5px;background:rgba(255,255,255,.94);border:1px solid #E2E2E2;border-radius:999px;box-shadow:0 2px 8px #00000008}
+.header-nav a{padding:8px 15px;border:1px solid transparent;border-radius:999px;text-decoration:none;color:#666;font-size:10px;font-weight:700;letter-spacing:.1em;transition:color .25s,border-color .25s,background .25s}
+.header-nav a:hover,.header-nav a[aria-current=page]{color:#111;border-color:#D8D8D8;background:#fafafa}
+.header-action{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid #E2E2E2;border-radius:999px;background:#fff;text-decoration:none;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:all .28s var(--ease)}
+.header-action:hover{border-color:#111;transform:translateY(-2px);box-shadow:0 6px 18px #0000000b}
+.header-action svg{width:13px;height:13px}
+.hero{position:relative;padding:clamp(76px,10vw,132px) 0 62px;border-bottom:1px solid var(--line);overflow:hidden}
+.hero:after{content:"";position:absolute;right:2%;top:15%;width:clamp(150px,23vw,310px);aspect-ratio:1;border:1px solid #e9e9e9;border-radius:50%;box-shadow:0 0 0 28px #0000,0 0 0 29px #ededed,0 0 0 58px #0000,0 0 0 59px #f0f0f0;pointer-events:none;opacity:.65}
+.hero-inner{position:relative;z-index:1;max-width:850px}
+.eyebrow,.micro-label{font-size:9px;font-weight:800;letter-spacing:.19em;text-transform:uppercase;color:#777}
+.eyebrow{display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:25px;height:1px;background:#111}
+h1{font-size:clamp(54px,9vw,112px);font-weight:800;line-height:.92;letter-spacing:-.09em;margin:25px 0 24px;max-width:900px}
+h1 span{color:#a3a3a3}
+.hero-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:28px}
+.intro{max-width:590px;margin:0;color:#666;font-size:clamp(14px,1.4vw,16px);line-height:1.9}
+.revision{flex:none;border-left:1px solid #d9d9d9;padding:3px 0 3px 18px;color:#777;font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.revision strong{display:block;margin-top:7px;color:#171717;font-size:11px;letter-spacing:0;text-transform:none}
+.layout{display:grid;grid-template-columns:245px minmax(0,760px);justify-content:space-between;gap:clamp(40px,8vw,120px);padding:70px 0 112px}
+.toc{position:sticky;top:26px;align-self:start;padding:19px 18px 17px;background:#fff;border:1px solid #E8E8E8;border-radius:17px;box-shadow:0 5px 22px #00000005}
+.toc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.toc-count{font:600 8px Inter,sans-serif;letter-spacing:.12em;color:#999}
+.toc a{display:flex;align-items:center;gap:13px;padding:10px 9px;margin:2px 0;border-radius:8px;text-decoration:none;color:#777;font-size:11px;font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease)}
+.toc a span{font:600 9px Inter,sans-serif;color:#aaa;font-variant-numeric:tabular-nums}
+.toc a:hover{background:#f6f6f6;color:#111;transform:translateX(3px)}
+.toc a.active{background:#f3f3f3;color:#111}
+.toc a.active span{color:#111}
+.policy{min-width:0}
+.policy section{position:relative;padding:0 0 42px;margin:0 0 42px;border-bottom:1px solid var(--line);opacity:0;transform:translate3d(0,22px,0);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.policy section.visible{opacity:1;transform:none}
+.policy section:last-child{border:0;margin:0;padding-bottom:0}
+.section-head{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.section-index{display:grid;place-items:center;width:31px;height:31px;border:1px solid #e3e3e3;border-radius:50%;font:600 9px Inter,sans-serif;color:#888;flex:none}
+h2{font-size:clamp(20px,2.3vw,25px);font-weight:750;letter-spacing:-.055em;line-height:1.25;margin:0}
+p{font-size:13px;color:#555;line-height:1.95;margin:0 0 14px}
+p:last-child{margin-bottom:0}
+ul{padding-left:19px;margin:12px 0 16px;color:#555}
+li{font-size:13px;line-height:1.85;padding:3px 0 3px 5px}
+li::marker{color:#aaa}
+.note{margin-top:18px;padding:17px 19px;background:#f2f2f2;border-left:2px solid #222;font-size:12px;color:#555}
+.contact-card{margin-top:24px;padding:24px 26px;background:#111;color:#fff;border-radius:13px;display:flex;justify-content:space-between;gap:20px;align-items:center;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.contact-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px #00000012}
+.contact-card strong{font-size:13px;letter-spacing:-.02em}
+.contact-card p{color:#aaa;font-size:11px;margin:5px 0 0}
+.contact-card a{display:inline-flex;align-items:center;gap:8px;font-size:10px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;white-space:nowrap;border-bottom:1px solid #777;padding-bottom:6px;transition:border-color .2s,color .2s}
+.contact-card a:hover{color:#ddd;border-color:#fff}
+.page-footer{border-top:1px solid var(--line);padding:22px 0 30px;display:flex;justify-content:space-between;gap:20px;color:#888;font-size:10px}
+.footer-brand{font-weight:800;letter-spacing:-.04em;color:#333}
+@media(max-width:850px){.header-nav{display:none}.layout{grid-template-columns:1fr;gap:34px;padding-top:40px}.toc{position:relative;top:auto;display:grid;grid-template-columns:1fr 1fr;gap:1px 8px}.toc-top{grid-column:1/-1}.hero:after{right:-9%;top:19%;opacity:.38}}
+@media(max-width:560px){.shell{width:calc(100% - 36px)}.site-header{padding:20px 18px 14px}.wordmark{font-size:17px}.header-action{padding:9px 12px;font-size:9px}.hero{padding:76px 0 42px}.hero:after{width:155px;right:-65px;top:10%}h1{font-size:clamp(54px,15vw,76px);margin:22px 0}.hero-bottom{display:block}.revision{display:inline-block;margin-top:24px}.layout{padding:34px 0 76px}.toc{padding:14px;grid-template-columns:1fr 1fr}.toc a{font-size:10px;padding:9px 6px;gap:8px}.policy section{padding-bottom:31px;margin-bottom:31px}.section-head{gap:12px}.contact-card{align-items:flex-start;flex-direction:column;padding:21px}.page-footer{font-size:9px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.policy section{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="site-header">
+<a class="wordmark" href="index.html" aria-label="NexusXModder home">NexusXModder<span class="wordmark-dot"></span></a>
+<nav class="header-nav" aria-label="Main navigation">
+<a href="index.html#home">HOME</a><a href="index.html#about">ABOUT ME</a><a href="index.html#projects">PROJECTS</a><a href="index.html#services">SERVICES</a>
+</nav>
+<a class="header-action" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6M9 12h12"/></svg>Back to portfolio</a>
+</header>
+<main class="shell">
+<section class="hero"><div class="hero-inner">
+<div class="eyebrow">Transparency / Privacy / Trust</div>
+<h1>Privacy<br>Policy<span>.</span></h1>
+<div class="hero-bottom"><p class="intro">A clear explanation of what information may be handled when you visit this portfolio, contact me, or follow an external link.</p><div class="revision">POLICY VERSION<strong>Last updated · 30 December 2026</strong></div></div>
+</div></section>
+<div class="layout"><nav class="toc" aria-label="Privacy policy sections">
+  <div class="toc-top"><span class="micro-label">CONTENTS</span><span class="toc-count">08 SECTIONS</span></div>
+  <a href="#overview" class="active"><span>01</span> Overview</a>
+  <a href="#site-data"><span>02</span> Website data</a>
+  <a href="#contact"><span>03</span> Contact enquiries</a>
+  <a href="#providers"><span>04</span> Service providers</a>
+  <a href="#retention"><span>05</span> Retention</a>
+  <a href="#your-choices"><span>06</span> Your choices</a>
+  <a href="#security"><span>07</span> Security</a>
+  <a href="#updates"><span>08</span> Policy updates</a>
+</nav><article class="policy">
+        <section id="overview"><div class="section-head"><span class="section-index">01</span><h2>Overview</h2></div>
+          <p>This portfolio is designed to be browsed without creating an account. You are not required to register or provide personal details to view projects, explore the site, or use its public pages.</p>
+          <p>Some technical information is processed to operate the website and understand its usage. If you submit a contact enquiry, the details you provide are processed so that I can receive and respond to your message.</p>
+        </section>
+        <section id="site-data"><div class="section-head"><span class="section-index">02</span><h2>Website data</h2></div>
+          <p>This website does not run heavy analytics or deep behavioral profiling, and it does not store personal data. When a page is visited, only minimal technical and interaction information may be processed where needed.</p>
+          <p>This minimal measurement is used solely to keep the site running, review basic performance, prevent abuse, and support occasional operational needs. Network identifiers may be truncated for security, and Do Not Track as well as Global Privacy Control signals are respected by the tracking endpoint.</p>
+          <p>No data is stolen or harvested. The site does not use advertising trackers, does not build advertising profiles, and does not sell visitor information. Any technical measurement stays first-party.</p>
+        </section>
+        <section id="contact"><div class="section-head"><span class="section-index">03</span><h2>Contact enquiries</h2></div>
+          <p>If you choose to use the contact form, the information you submit may include your name, email address and message. These details are used to understand your enquiry and communicate with you about it.</p>
+          <p>Please avoid including confidential, highly sensitive or unnecessary personal information in a message. Contact submissions are screened to reduce automated and abusive requests before being forwarded for delivery.</p>
+          <p>Your enquiry is not used to send unrelated promotional messages.</p>
+        </section>
+        <section id="providers"><div class="section-head"><span class="section-index">04</span><h2>Service providers & external links</h2></div>
+          <p>The website relies on selected infrastructure and service providers to host pages, protect forms, deliver submitted enquiries and provide web fonts. Those providers may process limited technical information as part of delivering their services and under their own privacy terms.</p>
+          <p>External links including social, messaging and code hosting platforms take you to services operated by other organisations. Once you leave this website, their privacy policies and practices apply.</p>
+          <p>Third-party font delivery may expose standard request information, such as your IP address and browser details, to the font provider.</p>
+        </section>
+        <section id="retention"><div class="section-head"><span class="section-index">05</span><h2>Data retention</h2></div>
+          <p>Technical usage records are retained for a limited operational period and are subject to automated retention controls. Contact messages may remain available for as long as reasonably necessary to respond to the enquiry and maintain the related conversation.</p>
+          <p>Retention periods may vary where security, legal or operational requirements make a different period necessary.</p>
+        </section>
+        <section id="your-choices"><div class="section-head"><span class="section-index">06</span><h2>Your choices & requests</h2></div>
+          <p>You can choose not to submit the contact form and can leave the website at any time. You may also send a request concerning personal information you have provided, including a request to access, correct or delete it.</p>
+          <p>To make a privacy-related request, contact me using the channel below. I may need enough information to identify the relevant enquiry before acting on a request.</p>
+          <div class="contact-card"><div><strong>Privacy-related enquiries</strong><p>For questions or requests about this policy and information you submitted.</p></div><a href="https://t.me/NexusXModder" target="_blank" rel="noopener noreferrer">Contact via Telegram ↗</a></div>
+        </section>
+        <section id="security"><div class="section-head"><span class="section-index">07</span><h2>Security</h2></div>
+          <p>Reasonable technical and organisational safeguards are used to protect the website and the information handled through it. These include request validation, abuse-prevention measures and access controls for restricted systems.</p>
+          <p>No website or internet transmission can be guaranteed completely secure. Please use care when deciding what information to send online.</p>
+        </section>
+        <section id="updates"><div class="section-head"><span class="section-index">08</span><h2>Changes to this policy</h2></div>
+          <p>This policy may be updated when the website, its services or applicable requirements change. The latest version and its revision date will always be published on this page.</p>
+          <p>Continued use of the website after an update means you are viewing the current published policy.</p>
+        </section>
+      </article></div>
+</main>
+<footer class="shell page-footer"><span class="footer-brand">© 2026 NexusXModder</span><span>Privacy, handled with care.</span></footer>
+<script>
+(()=>{const sections=[...document.querySelectorAll('.policy section')];const links=[...document.querySelectorAll('.toc a')];const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce||!('IntersectionObserver'in window)){sections.forEach(s=>s.classList.add('visible'));}
+else{const reveal=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');reveal.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -35px 0px'});sections.forEach(s=>reveal.observe(s));}
+if('IntersectionObserver'in window){const active=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-18% 0px -68% 0px'});sections.forEach(s=>active.observe(s));}
+})();
+</script>
+</body>
+</html>
