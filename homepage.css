@@ -222,7 +222,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .project-modal-actions a { padding: 12px 15px; border: 1px solid var(--ink); color: #fff; background: var(--ink); font-size: 11px; font-weight: 700; }
 .project-modal-actions a:hover { border-color: var(--accent); background: var(--accent); }
 @media (max-width: 900px) {
-  :root { --page: min(100% - 44px, 700px); }
+  :root { --page: min(calc(100% - 44px), 700px); }
   .site-header { min-height: 70px; padding-inline: 22px; }
   .desktop-nav { display: none; }
   .menu-toggle { display: block; }
