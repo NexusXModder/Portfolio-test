@@ -65,6 +65,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="project-showcase.css">
   <link rel="stylesheet" href="homepage.css">
+  <link rel="stylesheet" href="after-hero.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -132,86 +133,79 @@
       </div>
       <a class="scroll-cue" href="#about"><span>SCROLL TO EXPLORE</span><span class="scroll-cue-line"></span></a>
     </section>
-
-    <section class="about-section section-shell" id="about" aria-labelledby="about-title">
-      <div class="section-label"><span>ABOUT THE BUILDER</span><span>01 / PROFILE</span></div>
-      <div class="about-grid">
-        <h2 id="about-title">The interface is only <em>half</em> the story.</h2>
-        <div class="about-copy">
-          <p class="about-lead">I build for the whole experience — what people see, what they interact with, and the engineering that keeps everything working.</p>
-          <p>My work spans browser-based products, backend services, APIs, automation and licensing systems. I enjoy taking a problem apart, understanding its moving pieces, then bringing them together in a clear and dependable product.</p>
-          <a class="underlined-link" href="#experience">How I approach a build <span aria-hidden="true">↘</span></a>
+    <section class="nx-about section-shell" id="about" aria-labelledby="about-title">
+      <div class="nx-about-main">
+        <h2 id="about-title">The work doesn't end at the interface.</h2>
+        <div class="nx-about-copy">
+          <p class="nx-about-lead">I build the things people use — and the systems that make those things work.</p>
+          <p>That means more than putting a page together. I work across browser experiences, application logic, APIs, data and integrations, with attention to how the whole product behaves once it is in someone's hands.</p>
+          <a class="nx-inline-link" href="#experience">A little about the process <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="capability-strip">
-        <div><span class="capability-index">A</span><strong>Front-end craft</strong><p>Interfaces, responsive layouts and purposeful interaction.</p></div>
-        <div><span class="capability-index">B</span><strong>Backend systems</strong><p>APIs, data flow, authentication and application logic.</p></div>
-        <div><span class="capability-index">C</span><strong>Practical delivery</strong><p>Integrations, deployment and maintainable project structure.</p></div>
+      <div class="nx-capability-line" aria-label="Areas of work">
+        <span>Interface engineering</span><span>Application systems</span><span>APIs &amp; integrations</span><span>Product delivery</span>
       </div>
     </section>
 
-    <section class="approach-section" id="experience" aria-labelledby="approach-title">
-      <div class="section-shell approach-inner">
-        <div class="section-label section-label-light"><span>PROCESS &amp; EXPERIENCE</span><span>02 / APPROACH</span></div>
-        <div class="approach-heading">
-          <h2 id="approach-title">Curiosity first.<br><span>Working software</span> always.</h2>
-          <p>Every project is a chance to understand a new problem and make something useful from it. The tools change; the focus stays on clarity, reliability and the finished experience.</p>
+    <section class="nx-method" id="experience" aria-labelledby="method-title">
+      <div class="section-shell nx-method-inner">
+        <div class="nx-method-intro">
+          <h2 id="method-title">A clear process.<br><span>A working product.</span></h2>
+          <p>The right solution comes from understanding the problem first, then making deliberate decisions about the build.</p>
         </div>
-        <div class="approach-steps">
-          <article><span class="approach-number">01</span><div><h3>Start with the problem</h3><p>Understand the user, the constraints and what the product actually needs to do before choosing a stack.</p></div><span class="approach-arrow" aria-hidden="true">↗</span></article>
-          <article><span class="approach-number">02</span><div><h3>Build the complete system</h3><p>Connect the interface to the logic, APIs, data and integrations that make the experience real.</p></div><span class="approach-arrow" aria-hidden="true">↗</span></article>
-          <article><span class="approach-number">03</span><div><h3>Refine, test and ship</h3><p>Pay attention to responsive behavior, edge cases and the details people notice when they use the product.</p></div><span class="approach-arrow" aria-hidden="true">↗</span></article>
+        <div class="nx-method-list">
+          <article><span class="nx-method-index">01</span><div><h3>Understand the problem</h3><p>Get clear on the people, constraints and outcome before choosing tools or writing the first component.</p></div><span class="nx-method-word">Define</span></article>
+          <article><span class="nx-method-index">02</span><div><h3>Connect the whole system</h3><p>Bring the interface, application logic, data and integrations together instead of treating them as separate pieces.</p></div><span class="nx-method-word">Build</span></article>
+          <article><span class="nx-method-index">03</span><div><h3>Refine the real experience</h3><p>Check the responsive behavior, edge cases and details that matter when the product is actually used.</p></div><span class="nx-method-word">Deliver</span></article>
         </div>
       </div>
     </section>
 
-    <section class="project-section project-featured-section section-shell" id="projects" aria-labelledby="featured-projects-title">
-      <div class="section-label"><span>SELECTED BUILDS</span><span>03 / WORK</span></div>
-      <div class="project-section-heading">
-        <div class="project-heading-layout">
-          <div><h2 id="featured-projects-title" class="project-display-title">Made to<br>work<span class="project-title-period">.</span></h2></div>
-          <p class="project-section-intro">A selection of products and tools built around real problems — from browser experiences to APIs and connected systems.</p>
-        </div>
+    <section class="nx-work section-shell" id="projects" aria-labelledby="work-title">
+      <div class="nx-work-heading">
+        <h2 id="work-title">Selected work<span>.</span></h2>
+        <p>Different problems, different tools. Every project starts with a reason to exist and a job it needs to do well.</p>
       </div>
       <div id="featured-project-list" class="project-featured-list" aria-live="polite">
         <div class="project-featured-skeleton" aria-hidden="true"></div>
       </div>
     </section>
 
-    <section class="project-section project-archive-section section-shell" id="landing-pages" aria-labelledby="more-projects-title">
-      <div class="section-label"><span>MORE FROM THE WORKBENCH</span><span>04 / ARCHIVE</span></div>
-      <div class="project-section-heading project-archive-heading">
-        <div class="project-heading-layout">
-          <div><h2 id="more-projects-title" class="project-display-title">Other<br>experiments<span class="project-title-period">.</span></h2></div>
-          <p class="project-section-intro">Smaller builds and focused experiments. Each one explores a different idea, feature or technical challenge.</p>
+    <section class="nx-archive" id="landing-pages" aria-labelledby="archive-title">
+      <div class="section-shell nx-archive-inner">
+        <div class="nx-archive-heading">
+          <h2 id="archive-title">More from the workbench.</h2>
+          <p>Smaller builds and focused experiments. A wider look at the ideas, features and technical challenges explored along the way.</p>
         </div>
-      </div>
-      <div id="more-projects-list" class="project-archive-list" aria-live="polite">
-        <div class="project-archive-skeleton" aria-hidden="true"></div>
-      </div>
-      <div class="project-archive-footer"><span>PROJECT ARCHIVE</span><span>BUILT IN ITERATIONS · IMPROVED OVER TIME</span></div>
-    </section>
-
-    <section class="services-section section-shell" id="services" aria-labelledby="services-title">
-      <div class="section-label"><span>WAYS I CAN HELP</span><span>05 / SERVICES</span></div>
-      <div class="services-heading"><h2 id="services-title">Good work starts<br>with a clear plan<span>.</span></h2><p>From shaping an interface to connecting the systems behind it, the goal is always a useful result — not complexity for its own sake.</p></div>
-      <div class="service-list">
-        <details class="service-item" open>
-          <summary><span class="service-number">01</span><span class="service-name">Web application development</span><span class="service-plus" aria-hidden="true"></span></summary>
-          <div class="service-detail"><p>Responsive browser experiences with the functionality, data flow and integrations the product needs.</p><a href="#contact">Discuss a web app <span aria-hidden="true">↗</span></a></div>
-        </details>
-        <details class="service-item">
-          <summary><span class="service-number">02</span><span class="service-name">API &amp; backend development</span><span class="service-plus" aria-hidden="true"></span></summary>
-          <div class="service-detail"><p>Application APIs, authentication flows, database-connected features and server-side logic designed around the actual use case.</p><a href="#contact">Discuss an API or backend <span aria-hidden="true">↗</span></a></div>
-        </details>
-        <details class="service-item">
-          <summary><span class="service-number">03</span><span class="service-name">Interface design &amp; refinement</span><span class="service-plus" aria-hidden="true"></span></summary>
-          <div class="service-detail"><p>Thoughtful layout, typography, responsive behavior and interaction details that make a product easier to understand and use.</p><a href="#contact">Discuss an interface <span aria-hidden="true">↗</span></a></div>
-        </details>
+        <div id="more-projects-list" class="project-archive-list" aria-live="polite">
+          <div class="project-archive-skeleton" aria-hidden="true"></div>
+        </div>
+        <p class="nx-archive-foot"><span>More projects</span><span>Made, tested and improved over time</span></p>
       </div>
     </section>
 
-    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+    <section class="nx-services section-shell" id="services" aria-labelledby="services-title">
+      <div class="nx-services-heading">
+        <h2 id="services-title">What I can build<br>with you.</h2>
+        <p>Bring a clear problem or an early idea. We can work out what is needed and build the right-sized solution.</p>
+      </div>
+      <div class="nx-service-list">
+        <details class="nx-service-item" open>
+          <summary><span>01</span><b>Web applications</b><i aria-hidden="true"></i></summary>
+          <div class="nx-service-detail"><p>Responsive browser products with the interface, application behavior and integrations connected into one experience.</p><a href="#contact">Discuss a web application ↗</a></div>
+        </details>
+        <details class="nx-service-item">
+          <summary><span>02</span><b>APIs &amp; backend systems</b><i aria-hidden="true"></i></summary>
+          <div class="nx-service-detail"><p>API endpoints, authentication, database-backed features and server-side logic shaped around the real requirements.</p><a href="#contact">Discuss a backend project ↗</a></div>
+        </details>
+        <details class="nx-service-item">
+          <summary><span>03</span><b>Interface design &amp; refinement</b><i aria-hidden="true"></i></summary>
+          <div class="nx-service-detail"><p>Information hierarchy, responsive layouts and interaction details that make an existing or new product clearer to use.</p><a href="#contact">Discuss an interface ↗</a></div>
+        </details>
+      </div>
+    </section>
+
+<section class="contact-section nx-contact" id="contact" aria-labelledby="contact-title">
       <div class="section-shell contact-inner">
         <div class="section-label section-label-light"><span>HAVE A PROJECT IN MIND?</span><span>06 / CONTACT</span></div>
         <div class="contact-layout">
@@ -242,24 +236,25 @@
         </div>
       </div>
     </section>
-  </main>
 
-  <footer class="site-footer">
-    <div class="footer-main section-shell">
-      <a class="footer-wordmark" href="#home">NEXUSXMODDER<span>.</span></a>
-      <p>Thoughtful interfaces. Reliable systems. Useful software.</p>
-      <div class="footer-links">
-        <a href="https://github.com/NexusXModder" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a href="https://t.me/NexusXModder" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
-        <a href="https://www.instagram.com/ariyan.inf3cted/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+</main>
+
+  <footer class="nx-footer">
+    <div class="section-shell nx-footer-main">
+      <a class="nx-footer-wordmark" href="#home">NEXUSXMODDER<span>.</span></a>
+      <p>Web applications, APIs and developer tools.</p>
+      <nav aria-label="Footer navigation">
+        <a href="https://github.com/NexusXModder" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://t.me/NexusXModder" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://www.instagram.com/ariyan.inf3cted/" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="/nexus-intelligence/">Nexus Intelligence</a>
         <a href="/privacy.html">Privacy Policy</a>
-      </div>
+      </nav>
     </div>
-    <div class="footer-bottom section-shell"><span>© 2026 NexusXModder. All rights reserved.</span><a href="#home">Back to top ↑</a></div>
+    <div class="section-shell nx-footer-bottom"><span>© 2026 NexusXModder. All rights reserved.</span><a href="#home">Back to top ↑</a></div>
   </footer>
 
-  <div class="contact-success-modal" id="contact-success-modal" hidden aria-hidden="true">
+<div class="contact-success-modal" id="contact-success-modal" hidden aria-hidden="true">
     <section class="contact-success-card" id="contact-success-card" role="alertdialog" aria-modal="true" aria-labelledby="contact-success-title" aria-describedby="contact-success-description">
       <div><h2 id="contact-success-title">Message sent</h2><p id="contact-success-description">Your message has been delivered successfully. Thank you for reaching out.</p></div>
       <button id="contact-success-dismiss" type="button">Close</button>
